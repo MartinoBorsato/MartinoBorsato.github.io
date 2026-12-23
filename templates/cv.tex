@@ -19,7 +19,7 @@
 \pagestyle{cv}
 \newcommand{\sect}[1]{\par\pagebreak[2]\vspace{<< '9pt' if short else '14pt plus 4pt' >>}%
   {\leftskip=0pt\large\bfseries\strut #1\strut\par\nobreak{\color{rule}\hrule height 0.5pt}\nobreak}\nobreak\vspace{<< '2pt' if short else '3pt' >>}\nobreak}
-\newcommand{\entry}[2]{\par\addvspace{\ent}{\interlinepenalty=10000\leftskip=\gut\noindent\hspace*{-\gut}\makebox[\gut][l]{\small\color{soft}#1}#2\par}}
+\newcommand{\entry}[2]{\par\addvspace{\ent}{\let\\\newline\interlinepenalty=10000\leftskip=\gut\noindent\hspace*{-\gut}\makebox[\gut][l]{\small\color{soft}#1}#2\par}}
 \newcommand{\soft}[1]{{\color{soft}#1}}
 \newcommand{\seg}[2]{{\color[HTML]{#1}\rule{#2\textwidth}{3pt}}}
 \begin{document}\raggedright\setlength{\parindent}{0pt}
