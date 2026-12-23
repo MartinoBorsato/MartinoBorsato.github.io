@@ -202,8 +202,8 @@ education:
     where: {en: "University of Padova", it: "Università degli Studi di Padova"}
 
 funding:
-  - when: 2026                                           # CHECK: month and field
-    text: {en: "Italian national qualification as full professor.", it: "Abilitazione Scientifica Nazionale alle funzioni di professore di prima fascia."}
+  - when: 2026-07
+    text: {en: "Italian national qualification as full professor, field 02/A1 (experimental physics of fundamental interactions).", it: "Abilitazione Scientifica Nazionale alle funzioni di professore di prima fascia, settore 02/A1 (Fisica sperimentale delle interazioni fondamentali)."}
     short: true
   - when: 2025-10
     text: {en: "COST Action “Edge Deep Learning for Particle Physics” (EPIGRAPHY). Management Committee member for Italy and member of the core proposal-writing team.", it: "COST Action “Edge Deep Learning for Particle Physics” (EPIGRAPHY). Membro del Management Committee in rappresentanza dell'Italia e del gruppo centrale di scrittura della proposta."}
