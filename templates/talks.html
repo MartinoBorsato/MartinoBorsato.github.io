@@ -9,7 +9,7 @@
 {% set link = 'https://cds.cern.ch/record/' ~ x.cds if x.cds else x.url %}
   <div class="row"><div class="w">{{ x.when|when }}</div><div class="c">
     <p class="t">{% if link %}<a href="{{ link }}">{{ x.title|h }}</a>{% else %}{{ x.title|h }}{% endif %}</p>
-    <p class="soft">{{ x.event }}{% if x.event and x.place %}, {% endif %}{{ x.place|place }}{% if x.plenary %} <span class="tag">{{ ui.plenary }}</span>{% endif %}</p>
+    <p class="soft">{{ x.event }}{% if x.event and x.place %}, {% endif %}{{ x.place|place }}</p>
   </div></div>
 {% endfor %}
 </div></div>
