@@ -26,7 +26,7 @@ sup,sub{font-size:.7em;line-height:0}.m{white-space:nowrap;font-family:var(--ser
 
 /* the thin strip at the very top is LHCb along the beam, to scale: VELO, RICH 1, UT, magnet, SciFi, RICH 2, ECAL, HCAL, muon */
 .beam{height:6px;background:linear-gradient(90deg,#a9b0ba 0 7.4%,#7f6fc0 0 13.6%,#1f9a95 0 15.9%,#55637b 0 23%,#d9734a 0 33%,#55637b 0 40%,#1f9a95 0 49%,#7f6fc0 0 61.5%,#efb73e 0 68.5%,#e58f3c 0 77%,#c4455f 0)}
-.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.2rem 2rem;padding-block:1.1rem}
+.top{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.2rem 2rem;padding-block:1.1rem}
 .top .name{font-size:1.15rem;font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
 .top ul{display:flex;flex-wrap:wrap;gap:0 .35rem;margin-inline:-.7rem}
 .top li a{display:block;padding:.5rem .7rem;color:var(--ink);text-decoration:none;border-radius:6px}
