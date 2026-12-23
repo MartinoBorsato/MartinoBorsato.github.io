@@ -82,8 +82,7 @@ section{padding-block:clamp(1.8rem,3.4vw,3.1rem)}
 .row{display:grid;grid-template-columns:10.4rem minmax(0,1fr);gap:0 1.2rem;padding-block:.62rem}
 .row:first-child{padding-top:0}
 .row .w{color:var(--soft);font-variant-numeric:tabular-nums}.row .c{max-width:44rem}
-.talks .row{grid-template-columns:3.2rem minmax(0,1fr)}.talks .t{font:1.2rem/1.35 var(--serif)}
-.year{font-size:1.9rem!important;font-variant-numeric:tabular-nums}
+.talks .row{grid-template-columns:5.2rem minmax(0,1fr)}.talks .t{font:1.2rem/1.35 var(--serif)}
 .tag{display:inline-block;font-size:.82rem;font-weight:600;line-height:1.5;padding:0 .5rem;border-radius:4px;margin-left:.4rem;background:color-mix(in srgb,var(--rare) 15%,var(--bg));color:light-dark(#9c2c45,#f2a3b3)}
 
 /* the dark end of every page */
@@ -109,7 +108,7 @@ footer{display:flex;flex-wrap:wrap;gap:.3rem 2rem;justify-content:space-between;
 }
 @media(max-width:40rem){
   body{font-size:1rem}.about{grid-template-columns:minmax(0,1fr);gap:1.6rem}.about img{max-width:11rem}.topics{grid-template-columns:minmax(0,1fr)}
-  .papers li{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.talks .row{grid-template-columns:2.6rem minmax(0,1fr)}
+  .papers li{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.talks .row{grid-template-columns:4.6rem minmax(0,1fr);gap:0 .8rem}
   .top ul{gap:0}.top li a{padding-inline:.55rem}
 }
 @media print{.beam,.top ul,.stage,.end .pair,.go{display:none}.end{background:none;color:inherit}}

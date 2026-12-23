@@ -353,10 +353,7 @@ def build(data, cache, pdf=True):
     (DIST / "cv").mkdir()
 
     data = {**data, "talks": all_talks(data)}
-    by_year = {}
-    for t in data["talks"]:
-        by_year.setdefault(str(t["when"])[:4], []).append(t)
-    common = {**data, "papers": papers, "ui_all": UI, "totals": cache["totals"], "by_year": by_year,
+    common = {**data, "papers": papers, "ui_all": UI, "totals": cache["totals"],
               "n_talks": len(data["talks"]), "n_seminars": len(data.get("seminars") or []),
               "pdfs": PDFS}
 
@@ -367,7 +364,6 @@ def build(data, cache, pdf=True):
         env.filters["t"] = lambda v, lang=lang: pick(v, lang)
         env.filters["h"] = lambda v, lang=lang: Markup(to_html(pick(v, lang)))
         env.filters["when"] = lambda v, lang=lang: when(v, lang)
-        env.filters["month"] = lambda v, lang=lang: when(v, lang).split()[0] if "-" in str(v) else ""
         env.filters["place"] = lambda v, lang=lang: place(v, lang)
         folder = DIST if lang == "en" else DIST / "it"
         folder.mkdir(exist_ok=True)

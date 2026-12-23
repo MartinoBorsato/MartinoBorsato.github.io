@@ -319,7 +319,6 @@ teaching:
 
 talks:
   - {when: 2026-08, event: ICHEP 2026, place: "Natal, Brazil", title: "Recent results from LHCb on flavour-changing charged-current decays", cds: 2967743}   # CHECK: title and place
-  - {when: 2026-07, event: "Flavourful Opportunities in Semileptonic B Decays, MITP", place: "Mainz, Germany", title: "Radiative leptonic decays and Light Cone Distribution Amplitudes", url: "https://indico.mitp.uni-mainz.de/event/448/"}
   - {when: 2026-03, event: "The X17 particle: status and new ideas", place: "Trento, Italy", title: "Ongoing search for X17 at the LHCb experiment", cds: 2957825}   # CHECK: title and place
   - {when: 2025-11, event: WIFAI 2025, place: "Bari, Italy", title: "Status and prospects of rare decay searches at LHCb"}
   - {when: 2025-10, event: "Taming hadronic uncertainties in and beyond the Standard Model", place: "Paris, France", title: "Taming hadronic uncertainties using rare (semi-)leptonic decays"}
@@ -355,8 +354,8 @@ talks:
   - {when: 2014-10, event: "Implications of LHCb measurements and future prospects", place: CERN, title: "Experimental results in radiative $B$ decays", cds: 1956669}
   - {when: 2013-07, event: EPS-HEP 2013, place: "Stockholm, Sweden", title: "First results of the Focusing DIRC prototype"}
 
-# These were commented out in your last .tex file. Delete the block to hide them.
 seminars:
+  - {when: 2026-07, place: "Mainz Institute for Theoretical Physics (MITP)", title: "Radiative leptonic decays and Light Cone Distribution Amplitudes"}
   - {when: 2022-02, place: "EPFL, Lausanne", title: "The LHCb experiment: high energy physics at lower energy"}
   - {when: 2021-10, place: "IJCLab, Orsay", title: "Dark sector searches in flavor experiments"}
   - {when: 2021-07, place: Brookhaven National Laboratory, title: "Recent hints of lepton universality violation in rare $B$ decays"}
