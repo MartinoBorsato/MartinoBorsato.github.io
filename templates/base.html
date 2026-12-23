@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ person.name }}{% endblock %}</title>
+<meta name="description" content="{{ person.name }}, {{ person.role|t }}, {{ person.affiliation|t }}. {{ lead|t }}">
+{% set path = '' if page == 'index' else page %}
+<link rel="canonical" href="https://{{ site.domain }}/{{ 'it/' if lang == 'it' }}{{ path }}">
+<link rel="alternate" hreflang="en" href="https://{{ site.domain }}/{{ path }}">
+<link rel="alternate" hreflang="it" href="https://{{ site.domain }}/it/{{ path }}">
+<meta property="og:title" content="{{ person.name }}">
+<meta property="og:description" content="{{ person.role|t }}, {{ person.affiliation|t }}">
+<meta property="og:image" content="https://{{ site.domain }}/static/img/share.jpg">
+<link rel="icon" href="{{ root }}static/icon.svg" type="image/svg+xml">
+<link rel="preload" href="{{ root }}static/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ root }}static/style.css">
+{% block head %}{% endblock %}
+</head>
+<body>
+<a class="skip" href="#main">{{ ui.skip }}</a>
+<div class="beam"></div>
+<header class="wrap top">
+{% if page == 'index' %}
+  <span></span>
+{% else %}
+  <a class="name" href="index.html">{{ person.name }}</a>
+{% endif %}
+  <nav><ul>
+{% for p in ['publications', 'talks', 'students', 'cv'] %}
+    <li><a href="{{ p }}.html"{% if p == page %} aria-current="page"{% endif %}>{{ ui[p] }}</a></li>
+{% endfor %}
+    <li><a href="{{ other }}{{ page }}.html" lang="{{ 'it' if lang == 'en' else 'en' }}" hreflang="{{ 'it' if lang == 'en' else 'en' }}">{{ ui.other_lang }}</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<div class="end"><div class="wrap">
+{% block end %}{% endblock %}
+  <footer>
+    <span>{{ person.name }}, <a href="mailto:{{ person.email }}">{{ person.email }}</a></span>
+    <span>{{ ui.updated }} {{ updated }}</span>
+  </footer>
+</div></div>
+{% block script %}{% endblock %}
+</body>
+</html>

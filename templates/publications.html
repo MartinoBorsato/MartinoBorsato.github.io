@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}{{ ui.publications }}, {{ person.name }}{% endblock %}
+{% block main %}
+<div class="wrap page">
+<h1>{{ ui.publications }}</h1>
+<p class="intro">{{ ui.pub_intro }}</p>
+<p class="go"><a class="button" href="{{ person.links[0].url }}">{{ ui.full_list }}</a></p>
+{% for x in topics %}
+{% set group = papers|selectattr('topic', 'equalto', x.id)|list %}
+{% if group %}
+<div class="split" style="--c:var(--{{ x.id }})">
+  <div class="side"><img src="{{ root }}static/img/{{ x.id }}.webp" width="760" height="535" alt=""><h2>{{ x.name|t }}</h2></div>
+  <ul class="papers">
+{% for p in group %}
+    <li><span class="y">{{ p.year }}</span><div>
+      <p class="t"><a href="{{ p.url }}">{{ p.title|h }}</a></p>
+      <p class="d">{{ p.authors|t }}, {{ p.ref|t }}{% if p.arxiv %}, <a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>{% endif %}</p>
+{% if p.role %}
+      <p class="r">{{ p.role|h }}</p>
+{% endif %}
+    </div></li>
+{% endfor %}
+  </ul>
+</div>
+{% endif %}
+{% endfor %}
+</div>
+{% endblock %}

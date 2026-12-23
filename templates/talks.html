@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}{{ ui.talks }}, {{ person.name }}{% endblock %}
+{% block main %}
+<div class="wrap page talks">
+<h1>{{ ui.talks }}</h1>
+<p class="intro">{{ ui.talks_intro }}</p>
+{% for y, items in by_year.items() %}
+<div class="split"><h2 class="year">{{ y }}</h2><div>
+{% for x in items %}
+  <div class="row"><div class="w">{{ x.when|month }}</div><div class="c">
+{% set link = 'https://cds.cern.ch/record/' ~ x.cds if x.cds else x.url %}
+    <p class="t">{% if link %}<a href="{{ link }}">{{ x.title|h }}</a>{% else %}{{ x.title|h }}{% endif %}</p>
+    <p class="soft">{{ x.event }}{% if x.event and x.place %}, {% endif %}{{ x.place|place }}{% if x.plenary %} <span class="tag">{{ ui.plenary }}</span>{% endif %}</p>
+  </div></div>
+{% endfor %}
+</div></div>
+{% endfor %}
+{% if seminars %}
+<div class="split"><h2>{{ ui.seminars }}</h2><div>
+{% for x in seminars %}
+  <div class="row" style="grid-template-columns:5.6rem minmax(0,1fr)"><div class="w">{{ x.when|when }}</div><div class="c"><p class="t">{{ x.title|h }}</p><p class="soft">{{ x.place }}</p></div></div>
+{% endfor %}
+</div></div>
+{% endif %}
+</div>
+{% endblock %}

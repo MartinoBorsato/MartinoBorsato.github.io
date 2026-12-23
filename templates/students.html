@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}{{ ui.students }}, {{ person.name }}{% endblock %}
+{% block main %}
+<div class="wrap page">
+<h1>{{ ui.students }}</h1>
+<p class="intro">{{ for_students|h }}</p>
+<p class="go"><a class="button" href="{{ thesis_topics_url }}">{{ ui.thesis_link }}</a> <a class="button line" href="mailto:{{ person.email }}">{{ person.email }}</a></p>
+<div class="split" style="--c:var(--rare)"><h2>{{ ui.my_teaching }}</h2><div>
+{% for x in teaching if x.current %}
+  <div class="row" style="display:block"><div class="c">{{ x.text|h }}</div></div>
+{% endfor %}
+</div></div>
+<div class="split" style="--c:var(--ml)"><h2>{{ ui.hackathon }}</h2><p class="c" style="max-width:44rem">{{ hackathon|h }}</p></div>
+<div class="split"><h2>{{ ui.office }}</h2><p>{{ person.office|t }}<br><span class="soft">{{ person.address }}</span></p></div>
+</div>
+{% endblock %}

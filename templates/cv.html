@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}CV, {{ person.name }}{% endblock %}
+{% macro sect(title, items) %}
+<div class="split"><h2>{{ title }}</h2><div>
+{% for x in items %}
+  <div class="row"><div class="w">{{ x.when|when }}</div><div class="c">
+{% if x.what %}
+    <strong>{{ x.what|h }}</strong>, {{ x.where|h }}{% if x.detail %}<br><span class="soft">{{ x.detail|h }}</span>{% endif %}
+{% else %}
+    {{ x.text|h }}
+{% endif %}
+  </div></div>
+{% endfor %}
+</div></div>
+{% endmacro %}
+{% block main %}
+<div class="wrap page">
+<h1>{{ ui.cv_title }}</h1>
+<div class="go downloads">
+  <span>{{ ui.full_cv }}: <a href="{{ root }}cv/{{ pdfs[('en', false)] }}">{{ ui.in_english }}</a>, <a href="{{ root }}cv/{{ pdfs[('it', false)] }}">{{ ui.in_italian }}</a></span>
+  <span>{{ ui.short_cv }}: <a href="{{ root }}cv/{{ pdfs[('en', true)] }}">{{ ui.in_english }}</a>, <a href="{{ root }}cv/{{ pdfs[('it', true)] }}">{{ ui.in_italian }}</a></span>
+</div>
+{{ sect(ui.positions, positions) }}
+{{ sect(ui.education, education) }}
+{{ sect(ui.funding, funding) }}
+{{ sect(ui.lhcb_roles, lhcb_roles) }}
+{{ sect(ui.other_roles, other_roles) }}
+{{ sect(ui.teaching, teaching) }}
+{{ sect(ui.organisation, organisation) }}
+{{ sect(ui.reviewing, reviewing) }}
+{{ sect(ui.outreach, outreach) }}
+<div class="split"><h2>{{ ui.languages }}</h2><p>{{ languages|t }}</p></div>
+</div>
+{% endblock %}

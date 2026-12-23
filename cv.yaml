@@ -1,0 +1,431 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  This is the only file to edit.
+#  The website (English + Italian) and the four PDF CVs are all built from it.
+#
+#  Text:   "..." for one language only, or {en: "...", it: "..."} for both.
+#          If the Italian is missing, the English is used.
+#          You can use $LaTeX math$, *italics* and [links](https://...).
+#  Dates:  2025-09            → Sep 2025 / Set 2025
+#          2018-10 to 2023-05 → Oct 2018 – May 2023
+#          since 2025-05      → since May 2025 / da Mag 2025
+#          current            → current / in corso
+#  short: true  puts the entry in the two-page CV as well as in the full one.
+#
+#  Lines marked  # CHECK  are ones to confirm.
+# ─────────────────────────────────────────────────────────────────────────────
+
+site:
+  domain: martinoborsato.com
+
+person:
+  name: Martino Borsato
+  role: {en: "Associate Professor of Physics", it: "Professore associato di Fisica"}
+  affiliation: {en: "University of Milano-Bicocca", it: "Università degli Studi di Milano-Bicocca"}
+  email: martino.borsato@unimib.it
+  office: {en: "U2, 4th floor, room 4011", it: "U2, 4° piano, stanza 4011"}
+  address: "Dipartimento di Fisica G. Occhialini, Piazza della Scienza 3, 20126 Milano"
+  inspire_id: 1262186
+  inspire_bai: M.Borsato.2
+  orcid: 0000-0001-5760-2924
+  links:
+    - {name: INSPIRE, url: "https://inspirehep.net/authors/1262186"}
+    - {name: ORCID, url: "https://orcid.org/0000-0001-5760-2924"}
+    - {name: CERN GitLab, url: "https://gitlab.cern.ch/mborsato"}
+    - {name: {en: University page, it: Pagina di ateneo}, url: {en: "https://en.unimib.it/martino-borsato", it: "https://www.unimib.it/martino-borsato"}}
+    - {name: LHCb group in Bicocca, url: "https://sites.google.com/unimib.it/lhcbbicocca"}
+
+# ── Home page ────────────────────────────────────────────────────────────────
+
+lead:
+  en: "I study rare decays and search for new particles with the LHCb experiment at CERN."
+  it: "Studio decadimenti rari e cerco nuove particelle con l'esperimento LHCb al CERN."
+
+bio:
+  - en: "I am an experimental particle physicist. The Standard Model predicts the rare decays of beauty and charm particles very precisely, so a small deviation could reveal particles too heavy to be produced directly. I also search for light, weakly interacting particles, such as dark photons and heavy neutrinos, and develop machine-learning methods that process the detector's data in real time."
+    it: "Sono un fisico sperimentale delle particelle. Il Modello Standard predice con grande precisione i decadimenti rari delle particelle con quark beauty e charm, quindi una piccola deviazione potrebbe rivelare particelle troppo pesanti per essere prodotte direttamente. Cerco inoltre particelle leggere e debolmente interagenti, come fotoni oscuri e neutrini pesanti, e sviluppo metodi di machine learning per analizzare i dati del rivelatore in tempo reale."
+  - en: "I studied in Padova and took my PhD in Paris in 2015. I was then a postdoc in Santiago de Compostela and in Heidelberg, where I held a Humboldt fellowship. I came to Milano-Bicocca in 2023 with a Rita Levi Montalcini grant. Since January 2025 I have been one of the two conveners of the LHCb working group on rare decays."
+    it: "Ho studiato a Padova e ho conseguito il dottorato a Parigi nel 2015. Sono stato poi postdoc a Santiago de Compostela e a Heidelberg, dove ho avuto una borsa Humboldt. Sono arrivato a Milano-Bicocca nel 2023 con il programma Rita Levi Montalcini. Da gennaio 2025 sono uno dei due convener del gruppo di lavoro di LHCb sui decadimenti rari."
+
+topics:
+  - id: rare
+    name: {en: Rare decays of beauty and charm, it: Decadimenti rari di beauty e charm}
+    text:
+      en: "Transitions such as $b\\to s\\ell^+\\ell^-$, $b\\to s\\gamma$ and $c\\to u\\gamma$ are strongly suppressed in the Standard Model. I measure their angular distributions, the polarisation of the photon, and whether electrons and muons behave in the same way."
+      it: "Transizioni come $b\\to s\\ell^+\\ell^-$, $b\\to s\\gamma$ e $c\\to u\\gamma$ sono fortemente soppresse nel Modello Standard. Ne misuro le distribuzioni angolari, la polarizzazione del fotone e verifico se elettroni e muoni si comportano allo stesso modo."
+  - id: dark
+    name: {en: Light new particles, it: Nuove particelle leggere}
+    text:
+      en: "Dark matter and neutrino masses may be explained by light particles that interact very weakly. I look for dark photons, heavy neutral leptons and light scalars, often through decays that happen away from the collision point."
+      it: "La materia oscura e le masse dei neutrini potrebbero essere spiegate da particelle leggere che interagiscono molto debolmente. Cerco fotoni oscuri, leptoni neutri pesanti e scalari leggeri, spesso attraverso decadimenti lontani dal punto di collisione."
+  - id: ml
+    name: {en: Machine learning in real time, it: Machine learning in tempo reale}
+    text:
+      en: "LHCb reconstructs and selects collisions as they happen. I work on fast neural networks that recognise physics objects at that stage, for example the rings of light seen by the Cherenkov detectors."
+      it: "LHCb ricostruisce e seleziona le collisioni mentre avvengono. Lavoro su reti neurali veloci che riconoscono oggetti fisici già in quella fase, per esempio gli anelli di luce visti dai rivelatori Cherenkov."
+  - id: detectors
+    name: {en: Cherenkov detectors, it: Rivelatori Cherenkov}
+    text:
+      en: "I started out building and testing the Focusing DIRC, a compact detector that identifies particles from their Cherenkov light. I now study the performance of the ring-imaging detectors for the next upgrade of LHCb."
+      it: "Ho iniziato costruendo e provando il Focusing DIRC, un rivelatore compatto che identifica le particelle dalla loro luce Cherenkov. Oggi studio le prestazioni dei rivelatori ad anelli per il prossimo upgrade di LHCb."
+
+for_students:
+  en: "If you are looking for a thesis in particle physics, write to me or come by my office. Our group has projects in data analysis, machine learning and detector development, at bachelor's, master's and PhD level."
+  it: "Se cerchi una tesi in fisica delle particelle, scrivimi o passa in ufficio. Il nostro gruppo propone progetti di analisi dati, machine learning e sviluppo di rivelatori, per tesi triennali, magistrali e di dottorato."
+thesis_topics_url: "https://sites.google.com/unimib.it/lhcbbicocca/opportunities"
+
+# ── Papers ───────────────────────────────────────────────────────────────────
+# Give the arXiv number. Title, journal reference, DOI and citations come from
+# INSPIRE and update themselves. "status" is shown only until INSPIRE has a journal.
+# selected: true → home page and short CV.
+
+papers:
+  - arxiv: "2607.12825"
+    topic: rare
+    title: "Search for the decays $B^+_{(c)}\\to\\mu^+\\nu_\\mu\\gamma$"
+    status: {en: "submitted to Phys. Rev. Lett.", it: "sottomesso a Phys. Rev. Lett."}      # CHECK: status
+    selected: true
+  - arxiv: "2512.14551"
+    topic: dark
+    title: "Search for heavy neutral leptons in $B$-meson decays"
+    selected: true
+  - arxiv: "2509.26273"
+    topic: ml
+    authors: "M. Borsato, G. Laganà, M. Martinelli"
+    status: {en: "accepted in SciPost Phys. Proc.", it: "accettato in SciPost Phys. Proc."}
+    selected: true
+  - arxiv: "2506.14578"
+    topic: ml
+    title: "Perspective on machine learning for real-time analysis at the Large Hadron Collider experiments ALICE, ATLAS, CMS and LHCb"
+  - arxiv: "2502.10291"
+    topic: rare
+    selected: true
+  - arxiv: "2105.12668"
+    topic: dark
+    role: {en: "Editor of the paper and co-organiser of the workshop behind it.", it: "Editor dell'articolo e co-organizzatore del workshop da cui è nato."}
+  - arxiv: "2012.13241"
+    topic: rare
+    role: {en: "Supervised every step of the analysis, carried out with a doctoral student in Heidelberg, and interpreted the result in effective field theory.", it: "Ho supervisionato tutti gli aspetti dell'analisi, svolta con un dottorando di Heidelberg, e interpretato il risultato in teoria effettiva di campo."}
+    selected: true
+  - arxiv: "2010.06011"
+    topic: rare
+    role: {en: "Corresponding author. Led the analysis with a master's student and two colleagues in Paris.", it: "Autore corrispondente. Ho guidato l'analisi con uno studente magistrale e due colleghi di Parigi."}
+    selected: true
+  - arxiv: "1903.04497"
+    topic: dark
+    role: {en: "One of the two editors for LHCb. Wrote the chapters on backgrounds and upgrades.", it: "Uno dei due editor per LHCb. Ho curato i capitoli su fondi e upgrade."}
+  - arxiv: "1808.02006"
+    topic: rare
+    title: "Effective-field-theory arguments for pursuing lepton-flavor-violating $K$ decays at LHCb"
+    role: {en: "Simulated the detector response and estimated the sensitivity.", it: "Ho simulato la risposta del rivelatore e stimato la sensibilità."}
+  - arxiv: "1805.09820"
+    topic: dark
+    role: {en: "Main analyst, from the design of the search to publication.", it: "Autore principale dell'analisi, dal disegno della ricerca alla pubblicazione."}
+    selected: true
+  - arxiv: "1705.05802"
+    topic: rare
+    role: {en: "Devised a method to reject partially reconstructed background, measured efficiency corrections and validated the analysis.", it: "Ho ideato un metodo per ridurre il fondo parzialmente ricostruito, misurato correzioni di efficienza e contribuito alla validazione dell'analisi."}
+    selected: true
+  - arxiv: "1612.05210"
+    topic: dark
+    role: {en: "Corresponding author. Explored the parameter space of the model.", it: "Autore corrispondente. Ho esplorato lo spazio dei parametri del modello."}
+  - arxiv: "1501.03038"
+    topic: rare
+    role: {en: "Led the analysis to publication during my PhD. First LHCb analysis of this decay.", it: "Ho guidato l'analisi fino alla pubblicazione durante il dottorato. Prima analisi di questo decadimento in LHCb."}
+  - arxiv: "1410.0075"
+    topic: detectors
+    role: {en: "Developed the reconstruction of the Cherenkov angle and tested the prototype at SLAC.", it: "Ho sviluppato la ricostruzione dell'angolo Cherenkov e provato il prototipo a SLAC."}
+    selected: true
+  - inspire: "Borsato:2013ava"
+    topic: detectors
+
+# Papers with a short author list that INSPIRE finds but you don't want to feature.
+# The weekly check stops asking about them once they are here.
+ignore_papers:
+  - "2203.07316"
+  - "1905.00892"
+  - "1803.10379"
+  - "1711.00458"
+  - "1710.11091"
+  - "1706.01420"
+  - "1610.10084"
+  - "Anelli:2025zej"
+  - "Borsato:2018mud"
+  - "Borsato:2015zuf"
+  - "Roberts:2014wpa"
+  - "Borsato:2013hrs"
+  - "Vavra:2012gif"
+
+# ── Positions and education ──────────────────────────────────────────────────
+
+positions:
+  - when: since 2026                                     # CHECK: month
+    what: {en: Associate professor, it: Professore associato}
+    where: {en: "University of Milano-Bicocca", it: "Università degli Studi di Milano-Bicocca"}
+    short: true
+  - when: 2023-06 to 2026
+    what: {en: "Assistant professor, tenure track (RTD-B)", it: Ricercatore RTD-B}
+    where: {en: "University of Milano-Bicocca", it: "Università degli Studi di Milano-Bicocca"}
+    detail: {en: "Rita Levi Montalcini programme, project “Flavour anomalies and virtual photons”.", it: "Programma per giovani ricercatori Rita Levi Montalcini, progetto “Anomalie di sapore e fotoni virtuali”."}
+    short: true
+  - when: 2018-10 to 2023-05
+    what: {en: Postdoctoral researcher, it: Ricercatore postdoc}
+    where: "Physikalisches Institut, Universität Heidelberg"
+    detail: {en: "LHCb group of Prof. Stephanie Hansmann-Menzemer.", it: "Gruppo LHCb della Prof.ssa Stephanie Hansmann-Menzemer."}
+    short: true
+  - when: 2018-02 to 2018-04
+    what: Corresponding associate
+    where: CERN
+    detail: {en: "Fellowship to work for three months in the group of Prof. Andreas Schopper.", it: "Borsa per lavorare tre mesi nel gruppo del Prof. Andreas Schopper."}
+  - when: 2015-10 to 2018-09
+    what: {en: Postdoctoral researcher, it: Ricercatore postdoc}
+    where: "IGFAE, Universidade de Santiago de Compostela"
+    detail: {en: "ERC Starting Grant project of Diego Martínez Santos (no. 639068).", it: "Progetto ERC Starting Grant di Diego Martínez Santos (n. 639068)."}
+    short: true
+
+education:
+  - when: 2012-10 to 2015-10
+    what: {en: PhD in physics, it: Dottorato di ricerca in fisica}
+    where: "Université Paris Diderot, Laboratoire de l'Accélérateur Linéaire, Orsay"
+    detail: {en: "Highest mark, *mention très honorable avec félicitations*. Thesis: [Study of the $B^0\\to K^{*0}e^+e^-$ decay with LHCb and development of a novel concept of PID detector: the Focusing DIRC](https://cds.cern.ch/record/2104825). Supervisors: Marie-Hélène Schune and Nicolas Arnaud.", it: "Votazione massima, *mention très honorable avec félicitations*. Tesi: [Study of the $B^0\\to K^{*0}e^+e^-$ decay with LHCb and development of a novel concept of PID detector: the Focusing DIRC](https://cds.cern.ch/record/2104825). Relatori: Marie-Hélène Schune e Nicolas Arnaud."}
+    short: true
+  - when: 2010 to 2012
+    what: {en: Master's degree in physics (Laurea Magistrale), it: Laurea Magistrale in Fisica}
+    where: {en: "University of Padova, 110/110", it: "Università degli Studi di Padova, 110/110"}
+    detail: {en: "Thesis on charged-particle identification with the Focusing DIRC of the SuperB experiment. Supervisors: Nicolas Arnaud and Roberto Stroili.", it: "Tesi sull'identificazione di particelle cariche con il Focusing DIRC dell'esperimento SuperB. Relatori: Nicolas Arnaud e Roberto Stroili."}
+    short: true
+  - when: 2011 to 2012
+    what: "Master 2 NPAC"
+    where: "Université Paris-Sud XI, Orsay"
+    detail: {en: "Twelve months abroad with an Erasmus grant.", it: "Periodo di studio di dodici mesi finanziato dal programma Erasmus."}
+  - when: 2007 to 2010
+    what: {en: Bachelor's degree in physics (Laurea Triennale), it: Laurea di primo livello in Fisica}
+    where: {en: "University of Padova", it: "Università degli Studi di Padova"}
+
+funding:
+  - when: 2025-10
+    text: {en: "COST Action “Edge Deep Learning for Particle Physics” (EPIGRAPHY). Management Committee member for Italy and member of the core proposal-writing team.", it: "COST Action “Edge Deep Learning for Particle Physics” (EPIGRAPHY). Membro del Management Committee in rappresentanza dell'Italia e del gruppo centrale di scrittura della proposta."}
+    short: true
+  - when: 2024-12
+    text: {en: "Giovani Talenti prize of the University of Milano-Bicocca, under the patronage of the Accademia Nazionale dei Lincei. First prize for physical sciences.", it: "Premio Giovani Talenti dell'Università di Milano-Bicocca, con il patrocinio dell'Accademia Nazionale dei Lincei. Primo premio per l'area Scienze Fisiche."}
+    short: true
+  - when: 2022-08
+    text: {en: "Rita Levi Montalcini programme for young researchers (2020 call): three-year tenure-track position plus research costs, €202k in total.", it: "Programma per Giovani Ricercatori Rita Levi Montalcini (bando 2020): contratto RTD-B di tre anni più costi di ricerca, per un totale di 202 k€."}
+    short: true
+  - when: 2022-08
+    text: {en: "Permanent researcher position at INFN, ranked second in a national competition for 18 posts (call 23521/2021). Declined.", it: "Posto di ricercatore INFN di III livello a tempo indeterminato, secondo in graduatoria nel concorso per 18 posti (bando 23521/2021). Declinato."}
+    short: true
+  - when: 2021-10
+    text: {en: "Marie Skłodowska-Curie Innovative Training Network SMARTHEP, on machine learning, real-time analysis and hybrid computing. One of the doctoral positions was in Heidelberg, supervised with Prof. Hansmann-Menzemer.", it: "Rete di formazione Marie Skłodowska-Curie (MSCA-ITN) SMARTHEP, su machine learning, analisi in tempo reale e architetture di calcolo ibride. Uno dei dottorandi è stato formato a Heidelberg con la supervisione della Prof.ssa Hansmann-Menzemer e mia."}
+    short: true
+  - when: 2021-04
+    text: {en: "Italian national qualification as associate professor, field 02/A1 (experimental physics of fundamental interactions).", it: "Abilitazione Scientifica Nazionale alle funzioni di professore di seconda fascia, settore 02/A1 (Fisica sperimentale delle interazioni fondamentali)."}
+    short: true
+  - when: 2020-03
+    text: {en: "Alexander von Humboldt research fellowship for the project “Breaking symmetries with electrons at LHCb”, two years in Heidelberg.", it: "Borsa di ricerca della fondazione Alexander von Humboldt per il progetto “Breaking symmetries with electrons at LHCb”, due anni a Heidelberg."}
+    short: true
+  - when: 2016 to 2019
+    text: {en: "Three Seals of Excellence from the European Commission for Horizon 2020 proposals (2016, 2017 and 2019).", it: "Tre Seal of Excellence della Commissione Europea per proposte Horizon 2020 (2016, 2017 e 2019)."}
+  - when: 2013-02
+    text: {en: "Elsevier young researcher award at the Vienna Conference on Instrumentation (VCI 2013).", it: "Premio Elsevier per giovani ricercatori alla Vienna Conference on Instrumentation (VCI 2013)."}
+
+# ── Responsibilities ─────────────────────────────────────────────────────────
+
+lhcb_roles:
+  - when: 2025 to 2026
+    text: {en: "Convener of the Rare Decays physics working group (about 200 people, more than 70 analyses in progress).", it: "Convener del gruppo di lavoro di fisica Rare Decays (circa 200 persone, più di 70 analisi in corso)."}
+    short: true
+  - when: 2025 to 2026
+    text: {en: "Member of the Physics Planning Group.", it: "Membro del Physics Planning Group."}
+    short: true
+  - when: 2023 to 2025
+    text: {en: "Member of the Speakers' Bureau, which oversees the quality of talks given on behalf of the collaboration.", it: "Membro dello Speakers' Bureau, responsabile della qualità delle presentazioni a nome della collaborazione."}
+    short: true
+  - when: 2020 to 2021
+    text: {en: "Convener of the Electroweak Penguin subgroup (about 80 people): rare semileptonic decays, lepton universality tests and angular analyses.", it: "Convener del sottogruppo Electroweak Penguin (circa 80 persone): decadimenti rari semileptonici, test di universalità leptonica e analisi angolari."}
+    short: true
+  - when: 2017 to 2018
+    text: {en: "Convener of the Run 1–2 Performance group (about 60 people): detector performance and calibration of the data used by the whole collaboration.", it: "Convener del gruppo Run 1–2 Performance (circa 60 persone): prestazioni del rivelatore e calibrazione dei dati usati dall'intera collaborazione."}
+    short: true
+  - when: 2017 to 2018
+    text: {en: "Convener of the Exotica and Higgs subgroup (about 20 people): searches for exotic particles and studies of the Higgs boson.", it: "Convener del sottogruppo Exotica and Higgs (circa 20 persone): ricerche di particelle esotiche e studi del bosone di Higgs."}
+    short: true
+
+other_roles:
+  - when: since 2025
+    text: {en: "Management Committee member for Italy, with Prof. Simone Giagu, in the COST Action [EPIGRAPHY](https://epigraphy.ai/) (CA24153).", it: "Membro del Management Committee della COST Action [EPIGRAPHY](https://epigraphy.ai/) (CA24153) in rappresentanza dell'Italia, insieme al Prof. Simone Giagu."}
+  - when: 2023 to 2025                                   # CHECK: dates
+    text: {en: "Leader of the machine-learning work package of the MSCA network SMARTHEP.", it: "Responsabile del work package Machine Learning della rete MSCA SMARTHEP."}
+    short: true
+
+# ── Students ─────────────────────────────────────────────────────────────────
+# Numbers only, no names. They appear in the CV, not on the website.
+
+supervised: {phd: 6, master: 8, bachelor: 7}             # CHECK: numbers
+supervision:
+  - when: 2025 to 2026
+    text: {en: "Supervisor of two undergraduate students during their one-month INFN internships at CERN.", it: "Supervisore di due studenti della laurea triennale durante gli stage INFN di un mese al CERN."}
+    short: true
+
+hackathon:
+  en: "Every year we run a physics hackathon for undergraduates: one week to turn an idea into a working project. One team built a cloud chamber from Peltier cells and computer fans, with a camera and a YOLO network that spots particle tracks in the gas and triggers in real time."
+  it: "Ogni anno organizziamo un hackathon di fisica per gli studenti della triennale: una settimana per trasformare un'idea in un progetto che funziona. Un gruppo ha costruito una camera a nebbia con celle di Peltier e ventole da computer, con una telecamera e una rete YOLO che riconosce le tracce nel gas e fa da trigger in tempo reale."
+
+# ── Teaching ─────────────────────────────────────────────────────────────────
+# current: true → shown on the Students page.
+
+teaching:
+  - when: since 2025
+    text: {en: "Lectures on frequentist and Bayesian statistics in the course Statistics and Data Analysis, master's degree in physics, University of Milano-Bicocca (in English).", it: "Lezioni di statistica frequentista e bayesiana nel corso Statistics and Data Analysis, laurea magistrale in Fisica, Università di Milano-Bicocca (in inglese)."}
+    current: true
+    short: true
+  - when: since 2024
+    text: {en: "Physics Laboratory 2 (electrical circuits), bachelor's degree in physics, University of Milano-Bicocca.", it: "Laboratorio di Fisica 2 (circuiti elettrici), laurea triennale in Fisica, Università di Milano-Bicocca."}
+    current: true
+    short: true
+  - when: current
+    text: {en: "Hands-on classes in computing and statistics, bachelor's degree in physics, University of Milano-Bicocca.", it: "Esercitazioni di laboratorio di calcolo e statistica, laurea triennale in Fisica, Università di Milano-Bicocca."}
+    current: true
+    short: true
+  - when: 2024 to 2026
+    text: {en: "Co-organiser of the physics hackathon for undergraduates at Milano-Bicocca, three editions: one week to develop a project, such as a cloud chamber with a real-time trigger based on a YOLO classifier.", it: "Co-organizzazione dell'hackathon di fisica per studenti della triennale a Milano-Bicocca, tre edizioni: una settimana per sviluppare un progetto, per esempio una camera a nebbia con un trigger in tempo reale basato su un classificatore YOLO."}
+    short: true
+  - when: 2023-06
+    text: {en: "Three lectures at the summer school of the Heidelberg graduate school HGSFP: “Rare is precious: can we identify new physics before building more energetic colliders?”", it: "Tre lezioni alla scuola estiva della scuola di dottorato HGSFP di Heidelberg: “Rare is precious: can we identify new physics before building more energetic colliders?”"}
+  - when: 2018 to 2023
+    text: {en: "Exercise classes for the master's course in particle physics, two semesters, Heidelberg.", it: "Esercitazioni per il corso magistrale di fisica delle particelle, due semestri, Heidelberg."}
+    short: true
+  - when: 2021 to 2022
+    text: {en: "Machine Learning for Particle Physics, one-week intensive course, Heidelberg (April 2021 and April 2022).", it: "Machine Learning per la fisica delle particelle, corso intensivo di una settimana, Heidelberg (aprile 2021 e aprile 2022)."}
+    short: true
+  - when: 2021-10
+    text: {en: "Physics at the Large Hadron Collider, one-semester master's course with two other professors, Heidelberg.", it: "Fisica al Large Hadron Collider, corso magistrale di un semestre con altri due professori, Heidelberg."}
+    short: true
+  - when: 2019 to 2020
+    text: {en: "Exercise classes for the master's course Statistical Methods in Particle Physics, one semester, Heidelberg.", it: "Esercitazioni per il corso magistrale Metodi statistici per la fisica delle particelle, un semestre, Heidelberg."}
+  - when: 2019 to 2020
+    text: {en: "Tutor for the student seminar on recent results and future directions in particle physics, two semesters, Heidelberg.", it: "Tutor per i seminari degli studenti su risultati recenti e direzioni future nella fisica delle particelle, due semestri, Heidelberg."}
+  - when: 2017-11
+    text: {en: "Two-hour blackboard lecture for doctoral students on the motivations of LHCb, LHCb Starter Talks, CERN.", it: "Lezione di due ore alla lavagna per dottorandi sulle motivazioni di LHCb, ciclo LHCb Starter Talks, CERN."}
+  - when: 2017-10
+    text: {en: "Four hours of blackboard lectures for French doctoral students on lepton flavour (universality) violation in rare meson decays, GDR Intensity Frontier, Institut Henri Poincaré, Paris.", it: "Quattro ore di lezione alla lavagna per dottorandi francesi sulla violazione del sapore e dell'universalità leptonica nei decadimenti rari dei mesoni, GDR Intensity Frontier, Institut Henri Poincaré, Parigi."}
+  - when: 2013 to 2015
+    text: {en: "About 200 hours of teaching during the PhD at Université Paris Diderot: physics laboratory, experimental methods, physics for medical students and basic computing.", it: "Circa 200 ore di insegnamento durante il dottorato all'Université Paris Diderot: laboratorio di fisica, tecniche sperimentali, fisica per studenti di medicina e informatica di base."}
+    short: true
+
+# ── Talks ────────────────────────────────────────────────────────────────────
+# New LHCb talks are found on the CERN Document Server and added by themselves.
+# Write one here only to correct it (same cds number) or if it was not on behalf of LHCb.
+# cds: the record number of the slides on the CERN Document Server (optional).
+
+talks:
+  - {when: 2026-08, event: ICHEP 2026, place: "Natal, Brazil", title: "Recent results from LHCb on flavour-changing charged-current decays", cds: 2967743}   # CHECK: title and place
+  - {when: 2026-07, event: "Flavourful Opportunities in Semileptonic B Decays, MITP", place: "Mainz, Germany", title: "Radiative leptonic decays and Light Cone Distribution Amplitudes", url: "https://indico.mitp.uni-mainz.de/event/448/"}
+  - {when: 2026-03, event: "The X17 particle: status and new ideas", place: "Trento, Italy", title: "Ongoing search for X17 at the LHCb experiment", cds: 2957825}   # CHECK: title and place
+  - {when: 2025-11, event: WIFAI 2025, place: "Bari, Italy", title: "Status and prospects of rare decay searches at LHCb"}
+  - {when: 2025-10, event: "Taming hadronic uncertainties in and beyond the Standard Model", place: "Paris, France", title: "Taming hadronic uncertainties using rare (semi-)leptonic decays"}
+  - {when: 2025-09, event: "FCCP 2025, Flavour Changing and Conserving Processes", place: "Anacapri, Italy", title: "Rare heavy-flavour decays at LHCb", cds: 2944895}
+  - {when: 2025-09, event: KAON 2025, place: "Mainz, Germany", title: "$B$ anomalies: status and prospects from LHCb", cds: 2942161, plenary: true}
+  - {when: 2025-05, event: "Workshop on radiative decays at LHCb", place: "Budapest, Hungary", title: "$D^0\\to V\\gamma$ with converted photons"}
+  - {when: 2024-06, event: "LHCb Collaboration Week", place: "Glasgow, UK", title: "Design and performance studies for the RICH detector in Upgrade II"}
+  - {when: 2023-09, event: CKM 2023, place: "Santiago de Compostela, Spain", title: "LFU in rare $b$ decays: update from LHCb", cds: 2871936, plenary: true}
+  - {when: 2023-02, event: Arbeitstreffen Kernphysik 2023, place: "Schleching, Germany", title: "Rare beauty-hadron decays in the precision era"}
+  - {when: 2022-07, event: SUSY 2022, place: "Ioannina, Greece", title: "LHCb indirect searches for physics BSM", cds: 2814919, plenary: true}
+  - {when: 2022-04, event: "Flavour at the Crossroads, MITP", place: "Mainz, Germany", title: "Electrons at LHCb", url: "https://indico.mitp.uni-mainz.de/event/257/contributions/3676/attachments/2830/3223/MITP_MBorsato_ElectronsLHCb.pdf"}   # CHECK: title and place
+  - {when: 2021-10, event: Flavour Anomaly Workshop, place: CERN, title: "$b\\to s\\ell\\ell$ measurements from LHCb", cds: 2789610}
+  - {when: 2021-09, event: NuFact 2021, place: "Cagliari, Italy", title: "Tests of neutrino mass models at LHCb", cds: 2780690}
+  - {when: 2020-12, event: "FSP workshop on long-lived particles at Belle II", place: online, title: "Long-lived particles at LHCb", cds: 2747335}   # CHECK: title and place
+  - {when: 2020-10, event: "Implications of LHCb measurements and future prospects", place: "CERN, online", title: "LHCb exotica searches", cds: 2743175}   # CHECK: title and place
+  - {when: 2020-09, event: Anomalies 2020, place: "Hyderabad, India, online", title: "Anomalies in rare $b$ decays: a review", cds: 2730758}
+  - {when: 2020-08, event: ICHEP 2020, place: "Prague, Czech Republic", title: "Rare radiative decays at LHCb", cds: 2725825}
+  - {when: 2019-05, event: LHCP 2019, place: "Puebla, Mexico", title: "Searches for long-lived particles and other unconventional signatures", cds: 2676221, plenary: true}
+  - {when: 2018-09, event: Flavour and Dark Matter 2018, place: "Karlsruhe, Germany", title: "Dark sector searches at LHCb", cds: 2640693}   # CHECK: title and place
+  - {when: 2018-06, event: Dark Matter 2018, place: "Santander, Spain", title: "Searches for dark-sector particles at LHCb", cds: 2629357}
+  - {when: 2018-05, event: Vulcano Workshop 2018, place: "Vulcano, Italy", title: "Dark matter at the LHC (for ATLAS, CMS and LHCb)", cds: 2320896}
+  - {when: 2018-04, event: "Dark Matter @ LHC", place: "Heidelberg, Germany", title: "Shining light on the dark sector with LHCb", cds: 2311962}
+  - {when: 2018-03, event: Rencontres de Moriond EW, place: "La Thuile, Italy", title: "Long-lived particles and dark photons at LHCb", cds: 2308627, plenary: true}
+  - {when: 2017-10, event: "Physics of HL-LHC and perspectives at HE-LHC", place: CERN, title: "Dark photons and other exotic searches", cds: 2291530}
+  - {when: 2017-09, event: Flavour and Dark Matter 2017, place: "Heidelberg, Germany", title: "Direct dark sector searches at LHCb", cds: 2288584}
+  - {when: 2017-05, event: LHCP 2017, place: "Shanghai, China", title: "Exotica searches at LHCb", cds: 2265181}
+  - {when: 2017-04, event: "Searches for long-lived particles at the LHC", place: CERN, title: "Long-lived particle searches at LHCb"}
+  - {when: 2017-04, event: "Current Trends in Flavor Physics", place: "Institut Henri Poincaré, Paris", title: "Lepton flavour universality tests at LHCb"}
+  - {when: 2016-06, event: Dark Matter 2016, place: "Santander, Spain", title: "Searches for exotica at the LHC with the LHCb experiment", cds: 2199208}
+  - {when: 2016-06, event: FPCP 2016, place: "Caltech, USA", title: "Review of rare $B$ decays (for ATLAS, CMS and LHCb)", cds: 2160120, plenary: true}
+  - {when: 2015-05, event: "Rare B decays in 2015: experiment and theory", place: "Edinburgh, UK", title: "Measurement of $R_K$ and future plans for LHCb", cds: 2022368}
+  - {when: 2015-02, event: Lake Louise Winter Institute, place: "Lake Louise, Canada", title: "Rare $B$ and charm decays at LHCb", cds: 1994280}
+  - {when: 2014-10, event: "Implications of LHCb measurements and future prospects", place: CERN, title: "Experimental results in radiative $B$ decays", cds: 1956669}
+  - {when: 2013-07, event: EPS-HEP 2013, place: "Stockholm, Sweden", title: "First results of the Focusing DIRC prototype"}
+
+# These were commented out in your last .tex file. Delete the block to hide them.
+seminars:
+  - {when: 2022-02, place: "EPFL, Lausanne", title: "The LHCb experiment: high energy physics at lower energy"}
+  - {when: 2021-10, place: "IJCLab, Orsay", title: "Dark sector searches in flavor experiments"}
+  - {when: 2021-07, place: Brookhaven National Laboratory, title: "Recent hints of lepton universality violation in rare $B$ decays"}
+  - {when: 2021-04, place: Karlsruhe Institute of Technology, title: "Measurements of flavor anomalies with the LHCb experiment"}
+  - {when: 2021-04, place: "Institute for Theoretical Physics, Heidelberg", title: "Neutral-current $B$ anomalies: an experimental perspective"}
+  - {when: 2018-11, place: Universität Heidelberg, title: "Dark sector searches at LHCb"}
+  - {when: 2018-04, place: "CP3, Louvain-la-Neuve", title: "The case for direct searches at LHCb"}
+  - {when: 2017-11, place: "Scuola Normale Superiore, Pisa", title: "Anomalies in $B$ decays: an experimental perspective"}
+  - {when: 2017-05, place: "Collider Cross Talk, CERN", title: "Search for new physics with $b\\to s\\ell\\ell$ decays at LHCb"}
+
+# ── Service ──────────────────────────────────────────────────────────────────
+
+organisation:
+  - when: 2026-10
+    text: {en: "Organising committee, [AIPHY2: Bayesian Statistics](https://agenda.infn.it/event/51770/), doctoral school at the Gran Sasso Science Institute, L'Aquila.", it: "Comitato organizzatore, [AIPHY2: Bayesian Statistics](https://agenda.infn.it/event/51770/), scuola di dottorato al Gran Sasso Science Institute, L'Aquila."}
+    short: true
+  - when: 2026-07
+    text: {en: "Organiser, [Flavourful Opportunities in Semileptonic $B$ Decays: Connecting Theory and Experiment](https://indico.mitp.uni-mainz.de/event/448/), two-week workshop funded by the Mainz Institute for Theoretical Physics.", it: "Organizzazione di [Flavourful Opportunities in Semileptonic $B$ Decays: Connecting Theory and Experiment](https://indico.mitp.uni-mainz.de/event/448/), workshop di due settimane finanziato dal Mainz Institute for Theoretical Physics."}
+    short: true
+  - when: 2026-02
+    text: {en: "Local organising committee, workshop Quantum Computing @ INFN, Milano-Bicocca.", it: "Comitato organizzatore locale del workshop Quantum Computing @ INFN, Milano-Bicocca."}
+  - when: 2025-06
+    text: {en: "Co-organiser, ML4Physics summer school, Ljubljana (Slovenia), co-funded by SMARTHEP.", it: "Co-organizzazione della scuola estiva ML4Physics, Lubiana (Slovenia), co-finanziata da SMARTHEP."}
+  - when: 2024-10
+    text: {en: "Organiser, final meeting of the European training network SMARTHEP, Milano-Bicocca (about 30 participants).", it: "Organizzazione dell'incontro finale della rete europea SMARTHEP, Milano-Bicocca (circa 30 partecipanti)."}
+  - when: 2024-03
+    text: {en: "Organiser, workshop on radiative leptonic decays, Marseille, partly funded by my Montalcini grant.", it: "Organizzazione del workshop Radiative leptonic decays, Marsiglia, in parte finanziato con i fondi Montalcini."}
+  - when: 2020 to 2021
+    text: {en: "Organiser, annual meeting of the German LHCb groups and flavour theorists (about 80 participants), Bonn 2020 and Dortmund 2021.", it: "Organizzazione dell'incontro annuale dei gruppi LHCb tedeschi e dei fisici teorici del flavour (circa 80 partecipanti), Bonn 2020 e Dortmund 2021."}
+  - when: 2020-02
+    text: {en: "Organiser, workshop Stealth physics at LHCb, Santiago de Compostela (34 participants).", it: "Organizzazione del workshop Stealth physics at LHCb, Santiago de Compostela (34 partecipanti)."}
+  - when: 2019-05
+    text: {en: "Convener of the Exotica session, Large Hadron Collider Physics conference, Puebla.", it: "Organizzazione della sessione Exotica alla conferenza Large Hadron Collider Physics, Puebla."}
+  - when: 2017-11
+    text: {en: "Organiser, workshop Implications of LHCb measurements and future prospects, CERN.", it: "Organizzazione del workshop Implications of LHCb measurements and future prospects, CERN."}
+  - when: 2017-10
+    text: {en: "Organiser, workshop Searches for long-lived particles at the LHC, ICTP Trieste.", it: "Organizzazione del workshop Searches for long-lived particles at the LHC, ICTP Trieste."}
+
+reviewing:
+  - when: since 2025
+    text: {en: "Reviewer of project proposals for the Swiss National Science Foundation.", it: "Revisore di progetti per il Fondo nazionale svizzero per la ricerca scientifica."}
+    short: true
+  - when: since 2020
+    text: {en: "Referee for Physical Review Letters, Physics Letters B, Physical Review D and Chinese Physics C.", it: "Revisore per Physical Review Letters, Physics Letters B, Physical Review D e Chinese Physics C."}
+    short: true
+  - when: since 2019
+    text: {en: "Member of seven PhD committees: EPFL (two), IGFAE Santiago de Compostela (three), LAPTH Annecy and University of Barcelona.", it: "Membro di sette commissioni di dottorato: EPFL (due), IGFAE Santiago de Compostela (tre), LAPTH Annecy e Università di Barcellona."}
+  - when: since 2016
+    text: {en: "Internal reviewer of five LHCb analyses, and of many more as working-group convener.", it: "Revisore interno di cinque analisi di LHCb, e di molte altre in qualità di convener."}
+
+outreach:
+  - when: 2015 to 2026                                   # CHECK: first year
+    text: {en: "Co-organiser of the International Masterclasses for high-school students in Paris (2015), Santiago (2016, 2017), at CERN (2018), in Heidelberg (2019, 2021) and Milano-Bicocca (2024, 2026).", it: "Co-organizzazione delle International Masterclass per studenti delle superiori a Parigi (2015), Santiago (2016, 2017), al CERN (2018), a Heidelberg (2019, 2021) e a Milano-Bicocca (2024, 2026)."}
+    short: true
+  - when: 2025-12
+    text: {en: "Video on cosmic rays for the social channels of the University of Milano-Bicocca (60,000 views).", it: "Video sui raggi cosmici per i canali social dell'Università di Milano-Bicocca (60 mila visualizzazioni)."}
+  - when: 2023 to 2025
+    text: {en: "Trips to CERN for physics students of Milano-Bicocca: introduction to flavour physics and underground guide at LHCb.", it: "Viaggi al CERN per gli studenti di fisica di Milano-Bicocca: introduzione alla fisica del sapore e guida sotterranea a LHCb."}
+  - when: 2020-11
+    text: {en: "Co-author of “In pursuit of right-handed photons”, CERN Courier.", it: "Coautore di “In pursuit of right-handed photons”, CERN Courier."}
+  - when: 2018-07
+    text: {en: "Organiser of the one-week Campus Científicos de Verano for Spanish high-school students, Santiago de Compostela (in Spanish).", it: "Organizzazione del Campus Científicos de Verano, una settimana per studenti delle superiori da tutta la Spagna, Santiago de Compostela (in spagnolo)."}
+  - when: 2016-12
+    text: {en: "Video call with two lower-secondary classes in Dozza Imolese about research in physics.", it: "Videoconferenza con due classi di scuola secondaria di primo grado di Dozza Imolese sulla ricerca in fisica."}
+  - when: 2016-05
+    text: {en: "Interview on CERN and on life as a researcher abroad, regional news of Rai 3 Veneto.", it: "Intervista sul CERN e sul mio percorso di ricercatore all'estero, TG regionale Rai 3 Veneto."}
+  - when: 2016-05
+    text: {en: "Public lecture on the new large experiments in physics, “Pensare il cambiamento”, Treviso (in Italian).", it: "Conferenza pubblica “Bosoni, neutrini, raggi cosmici, onde gravitazionali: le frontiere aperte dai nuovi grandi esperimenti della fisica”, incontri “Pensare il cambiamento”, Treviso."}
+
+languages:
+  en: "Italian (native), English (fluent), French (advanced), Spanish (advanced), German (intermediate)"
+  it: "Italiano (madrelingua), inglese (molto avanzato), francese (avanzato), spagnolo (avanzato), tedesco (intermedio)"

@@ -1,0 +1,108 @@
+\documentclass[<< '10pt' if short else '11pt' >>,a4paper]{article}
+\usepackage{fontspec,unicode-math}
+\setmainfont{STIXTwoText}[Path=./,Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic,BoldFont=*-SemiBold,BoldItalicFont=*-SemiBoldItalic]
+\setmathfont{STIXTwoMath-Regular.otf}[Path=./]
+\usepackage[a4paper,left=2.1cm,right=2.1cm,top=<< '1.7cm' if short else '2cm' >>,bottom=1.9cm,footskip=0.9cm]{geometry}
+\usepackage{xcolor}
+\definecolor{blue}{HTML}{1A3FC4}\definecolor{soft}{HTML}{5B5F66}\definecolor{rule}{HTML}{C9CDD4}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=blue,pdftitle={<< person.name >>, CV},pdfauthor={<< person.name >>}}
+\urlstyle{same}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\hyphenpenalty=10000\exhyphenpenalty=10000\raggedright
+\clubpenalty=10000\widowpenalty=10000
+\linespread{<< '1.0' if short else '1.03' >>}
+\newlength{\gut}\setlength{\gut}{<< '3.1cm' if short else '3.5cm' >>}
+\newlength{\ent}\setlength{\ent}{<< '2.6pt' if short else '4.2pt plus 1pt' >>}
+\makeatletter
+\def\ps@cv{\let\@oddhead\@empty\def\@oddfoot{\small\color{soft}<< person.name >>, << updated >>\hfill\thepage/\pageref*{end}}}
+\makeatother
+\pagestyle{cv}
+\newcommand{\sect}[1]{\par\pagebreak[2]\vspace{<< '9pt' if short else '14pt plus 4pt' >>}%
+  {\leftskip=0pt\large\bfseries\strut #1\strut\par\nobreak{\color{rule}\hrule height 0.5pt}\nobreak}\nobreak\vspace{<< '2pt' if short else '3pt' >>}\nobreak}
+\newcommand{\entry}[2]{\par\addvspace{\ent}{\interlinepenalty=600\leftskip=\gut\noindent\hspace*{-\gut}\makebox[\gut][l]{\small\color{soft}#1}#2\par}}
+\newcommand{\soft}[1]{{\color{soft}#1}}
+\newcommand{\seg}[2]{{\color[HTML]{#1}\rule{#2\textwidth}{3pt}}}
+\begin{document}\raggedright\setlength{\parindent}{0pt}
+\seg{A9B0BA}{.074}\seg{7F6FC0}{.062}\seg{1F9A95}{.023}\seg{55637B}{.071}\seg{D9734A}{.1}\seg{55637B}{.07}\seg{1F9A95}{.09}\seg{7F6FC0}{.125}\seg{EFB73E}{.07}\seg{E58F3C}{.085}\seg{C4455F}{.23}\par\vspace{12pt}
+{\LARGE\bfseries << person.name >>\par}\vspace{3pt}
+<< person.role|x >>, << person.affiliation|x >>\par\vspace{5pt}
+{\small << person.address|x >>\par
+\href{mailto:<< person.email >>}{<< person.email >>}\quad \href{https://<< site.domain >>}{<< site.domain >>}\quad
+ORCID \href{https://orcid.org/<< person.orcid >>}{<< person.orcid >>}\quad \href{<< person.links[0].url >>}{INSPIRE}\par
+<% if private.lines %>
+<< private.lines|x >>\par
+<% endif %>
+}
+<% macro entries(items) %>
+<% for e in items if e.short or not short %>
+<% if e.what %>
+\entry{<< e.when|when >>}{\textbf{<< e.what|x >>}, << e.where|x >><% if e.detail and not short %>\\\soft{<< e.detail|x >>}<% endif %>}
+<% else %>
+\entry{<< e.when|when >>}{<< e.text|x >>}
+<% endif %>
+<% endfor %>
+<% endmacro %>
+<% macro paper(p) %>
+\entry{<< p.year >>}{\href{<< p.url|replace('%', '\\%') >>}{<< p.title|x >>}\\\soft{<< p.authors|x >>, << p.ref|x >>}<% if p.role and not short %>\\<< p.role|x >><% endif %>}
+<% endmacro %>
+<% set metrics = ui.metrics.format(n=totals.published, h=totals.h_index, date=updated) %>
+<% set talkline = ui.metrics_more.format(t=n_talks, s=n_seminars) %>
+<% set superline = ui.supervised.format(p=supervised.phd, m=supervised.master, b=supervised.bachelor) %>
+
+\sect{<< ui.positions >>}
+<< entries(positions) >>
+\sect{<< ui.education >>}
+<< entries(education) >>
+\sect{<< ui.funding >>}
+<< entries(funding) >>
+<% if short %>
+\sect{<< ui.coordination >>}
+<% for e in lhcb_roles + other_roles if e.short %>
+\entry{<< e.when|when >>}{<% if e in lhcb_roles %>LHCb: <% endif %><< e.text|x >>}
+<% endfor %>
+\sect{<< ui.papers_talks >>}
+\par\vspace{2pt}<< metrics|x >> << talkline|x >>\par
+<% for p in papers if p.selected %><< paper(p) >><% endfor %>
+\sect{<< ui.teaching >>}
+<< entries(teaching) >>
+\entry{}{<< superline|x >>}
+<< entries(supervision) >>
+\sect{<< ui.organisation >>}
+<< entries(organisation) >>
+\sect{<< ui.reviewing >>}
+<< entries(reviewing) >>
+<% else %>
+\sect{<< ui.lhcb_roles >>}
+<< entries(lhcb_roles) >>
+\sect{<< ui.other_roles >>}
+<< entries(other_roles) >>
+\sect{<< ui.teaching >>}
+<< entries(teaching) >>
+\sect{<< ui.supervision >>}
+\entry{}{<< superline|x >>}
+<< entries(supervision) >>
+\sect{<< ui.selected >>}
+\par\vspace{2pt}<< metrics|x >> << ui.pub_intro|x >>\par
+<% for p in papers %><< paper(p) >><% endfor %>
+\sect{<< ui.conferences >>}
+<% for t in talks %>
+<% set link = 'https://cds.cern.ch/record/' ~ t.cds if t.cds else t.url %>
+\entry{<< t.when|when >>}{<% if link %>\href{<< link >>}{<< t.title|x >>}<% else %><< t.title|x >><% endif %>\\\soft{<< t.event|x >><% if t.event and t.place %>, <% endif %><< t.place|place|x >><% if t.plenary %>, << ui.plenary >><% endif %>}}
+<% endfor %>
+<% if seminars %>
+\sect{<< ui.seminars >>}
+<% for t in seminars %>
+\entry{<< t.when|when >>}{<< t.title|x >>\\\soft{<< t.place|place|x >>}}
+<% endfor %>
+<% endif %>
+\sect{<< ui.organisation >>}
+<< entries(organisation) >>
+\sect{<< ui.reviewing >>}
+<< entries(reviewing) >>
+\sect{<< ui.outreach >>}
+<< entries(outreach) >>
+<% endif %>
+\sect{<< ui.languages >>}
+\par\vspace{2pt}<< languages|x >>\par
+\label{end}
+\end{document}

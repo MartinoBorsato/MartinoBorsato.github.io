@@ -1,0 +1,118 @@
+en:
+  hero_caption: "The LHCb detector, cut open, with a simulated collision. Drag to turn it, or [take the 3D tour](https://explore-lhcb.web.cern.ch/#/en/tour)."
+  hero_credit: "Geometry: LHCb Collaboration, via [Phoenix](https://github.com/HSF/phoenix)."
+  hero_alt: "The LHCb detector in 3D, cut open along the beam"
+  about: About me
+  contact: Contact
+  elsewhere: Elsewhere
+  theses: Theses
+  hackathon: Physics hackathon
+  my_teaching: What I teach
+  skip: Skip to content
+  publications: Publications
+  talks: Talks
+  students: Students
+  cv: CV
+  other_lang: Italiano
+  research: Research
+  selected: Selected papers
+  all_papers: All selected papers
+  full_list: "Full list on INSPIRE"
+  for_students: Theses and teaching
+  thesis_link: Current thesis topics
+  students_link: Teaching and projects
+  office: Office
+  photo_alt: Portrait of Martino Borsato
+  pub_intro: "LHCb papers are signed by the whole collaboration in alphabetical order. These are the ones I worked on directly, together with papers written with smaller teams."
+  my_part: My part
+  talks_intro: "Talks at conferences and workshops. The titles link to the slides where they are public."
+  plenary: plenary
+  conferences: Conferences and workshops
+  seminars: Seminars
+  teaching: Teaching
+  supervision: Supervision
+  phd: PhD
+  master: Master's
+  bachelor: Bachelor's
+  now: in progress
+  download: "Download as PDF"
+  full_cv: Full CV
+  short_cv: Two-page CV
+  in_english: English
+  in_italian: Italian
+  positions: Positions
+  education: Education
+  funding: Funding, qualifications and awards
+  lhcb_roles: Responsibilities in the LHCb collaboration
+  other_roles: Other coordination
+  coordination: Coordination
+  organisation: Organisation of conferences and schools
+  reviewing: Reviewing
+  outreach: Outreach
+  languages: Languages
+  updated: Updated
+  metrics: "Co-author of {n} published papers, h-index {h} (INSPIRE, {date})."
+  metrics_more: "{t} talks at international conferences and workshops, {s} seminars."
+  supervised: "Supervised or co-supervised {p} PhD, {m} master's and {b} bachelor's students."
+  papers_talks: Papers and talks
+  website: Website
+  cv_title: Curriculum Vitae
+it:
+  hero_caption: "Il rivelatore LHCb in sezione, con una collisione simulata. Trascina per ruotarlo, oppure [fai la visita guidata in 3D](https://explore-lhcb.web.cern.ch/#/it/tour)."
+  hero_credit: "Geometria: Collaborazione LHCb, tramite [Phoenix](https://github.com/HSF/phoenix)."
+  hero_alt: "Il rivelatore LHCb in 3D, in sezione lungo il fascio"
+  about: Chi sono
+  contact: Contatti
+  elsewhere: Altrove
+  theses: Tesi
+  hackathon: Hackathon di fisica
+  my_teaching: Insegnamenti
+  skip: Vai al contenuto
+  publications: Pubblicazioni
+  talks: Presentazioni
+  students: Studenti
+  cv: CV
+  other_lang: English
+  research: Ricerca
+  selected: Articoli selezionati
+  all_papers: Tutti gli articoli selezionati
+  full_list: "Elenco completo su INSPIRE"
+  for_students: Tesi e didattica
+  thesis_link: Argomenti di tesi disponibili
+  students_link: Insegnamenti e progetti
+  office: Ufficio
+  photo_alt: Ritratto di Martino Borsato
+  pub_intro: "Gli articoli di LHCb sono firmati dall'intera collaborazione in ordine alfabetico. Questi sono quelli a cui ho lavorato direttamente, insieme ad articoli scritti con gruppi più piccoli."
+  my_part: Il mio contributo
+  talks_intro: "Presentazioni a conferenze e workshop. I titoli rimandano alle slide quando sono pubbliche."
+  plenary: plenaria
+  conferences: Conferenze e workshop
+  seminars: Seminari
+  teaching: Insegnamento
+  supervision: Supervisione di studenti
+  phd: Dottorato
+  master: Laurea magistrale
+  bachelor: Laurea triennale
+  now: in corso
+  download: "Scarica in PDF"
+  full_cv: CV completo
+  short_cv: CV di due pagine
+  in_english: inglese
+  in_italian: italiano
+  positions: Incarichi di ricerca
+  education: Formazione
+  funding: Finanziamenti, abilitazioni e premi
+  lhcb_roles: Incarichi di responsabilità nella collaborazione LHCb
+  other_roles: Altri incarichi di coordinamento
+  coordination: Attività di coordinamento
+  organisation: Organizzazione di congressi e scuole
+  reviewing: Attività di revisione
+  outreach: Terza missione
+  languages: Lingue
+  updated: Aggiornato a
+  metrics: "Coautore di {n} articoli pubblicati, h-index {h} (INSPIRE, {date})."
+  metrics_more: "{t} presentazioni a conferenze e workshop internazionali, {s} seminari."
+  supervised: "Relatore o correlatore di {p} tesi di dottorato, {m} magistrali e {b} triennali."
+  papers_talks: Articoli e presentazioni
+  website: Sito
+  cv_title: Curriculum Vitae
