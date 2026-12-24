@@ -61,7 +61,7 @@
     const shade = program(`uniform mat4 M; uniform vec4 r; uniform float z; out vec2 u; void main(){ u=vec2(gl_VertexID&1,gl_VertexID>>1); gl_Position=M*vec4(mix(r.xz,r.yw,u),z,1.); }`,
       `in vec2 u; uniform sampler2D t; uniform float k; out vec4 o; void main(){ o=vec4(.10,.12,.22,1.)*texture(t,u).r*k; }`);
     const line = program(`layout(location=0) in vec3 p; layout(location=1) in vec3 n; layout(location=2) in float m; uniform mat4 M; uniform float w; out float x; out float L; flat out float Q; void main(){ x=p.x; Q=m; L=.72+.38*dot(n,normalize(vec3(-.5,-.6,.8))); gl_Position=M*vec4(p+n*w*(1.+m*.9),1.); }`,
-      `in float x; in float L; flat in float Q; uniform float front,fade; uniform vec3 a,b; out vec4 o; void main(){ if(x>front) discard; o=vec4(mix(a,b,Q)*L,1.)*fade; }`);
+      `in float x; in float L; flat in float Q; uniform float front,tail; uniform vec3 a,b; out vec4 o; void main(){ if(x>front||x<tail) discard; o=vec4(mix(a,b,Q)*L,1.)*clamp((x-tail)/1.5,0.,1.); }`);
     const dot = program(`layout(location=0) in vec4 p; uniform mat4 M; uniform float px; flat out float Q; void main(){ Q=p.w; gl_Position=M*vec4(p.xyz,1.); gl_PointSize=px*(1.+p.w*.5)/gl_Position.w; }`,
       `flat in float Q; uniform float fade; uniform vec3 a,b; out vec4 o; void main(){ float d=length(gl_PointCoord-.5)*2.; float k=1.-smoothstep(.8,1.,d); if(k<=0.) discard; o=vec4(mix(a,b,Q),1.)*k*fade; }`);
     const U = (p, n) => gl.getUniformLocation(p, n);
@@ -87,8 +87,8 @@
     const dark = () => (document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark';
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     let p = still ? .45 : 0, reach = .5, turn = 0, wantTurn = 0, frame = 0;
-    // collisions on screen, newest last. e: which event; x: how far the particles are (null: follow the scroll); fade: 1 until a newer one replaces it
-    let shots = [{e: 0, x: null, fade: 1}];
+    // collisions on screen, newest last. e: which event; x: how far the particles are (null: follow the scroll)
+    let shots = [{e: 0, x: null}];
     const front = s => s.x ?? (still ? END : mix(.4, END, clamp(p / reach)));        // with the scroll, they arrive while the detector is still in view
     const draw = () => {
       const box = canvas.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1), W = Math.round(box.width * dpr), H = Math.round(box.height * dpr);
@@ -102,12 +102,12 @@
       gl.enable(gl.DEPTH_TEST); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
       gl.depthMask(false); gl.useProgram(shade); gl.bindVertexArray(none); gl.uniformMatrix4fv(U(shade, 'M'), false, M); gl.uniform4f(U(shade, 'r'), x0, x1, y0, y1); gl.uniform1f(U(shade, 'z'), fz); gl.uniform1f(U(shade, 'k'), night ? .9 : .62); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
       gl.depthMask(true); gl.useProgram(solid); gl.bindVertexArray(model); gl.uniformMatrix4fv(U(solid, 'M'), false, M); gl.uniform1f(U(solid, 's'), 1 / head.scale); gl.uniform1f(U(solid, 'dim'), night ? .86 : 1); gl.drawElements(gl.TRIANGLES, tri.length, gl.UNSIGNED_INT, 0);
-      for (const s of [...shots].reverse()) {
-        const x = front(s), trk = shape(s.e);
-        gl.useProgram(line); gl.bindVertexArray(trk.v); gl.uniformMatrix4fv(U(line, 'M'), false, M); gl.uniform1f(U(line, 'front'), x); gl.uniform1f(U(line, 'fade'), s.fade); gl.uniform1f(U(line, 'w'), .027); gl.uniform3f(U(line, 'a'), ...a); gl.uniform3f(U(line, 'b'), ...b); gl.drawElements(gl.TRIANGLES, trk.n, gl.UNSIGNED_INT, 0);
+      for (let i = shots.length; i--;) {        // each collision clears the tracks of the one before it as it goes through
+        const s = shots[i], x = front(s), tail = shots[i + 1] ? front(shots[i + 1]) : -99, trk = shape(s.e);
+        gl.useProgram(line); gl.bindVertexArray(trk.v); gl.uniformMatrix4fv(U(line, 'M'), false, M); gl.uniform1f(U(line, 'front'), x); gl.uniform1f(U(line, 'tail'), tail); gl.uniform1f(U(line, 'w'), .027); gl.uniform3f(U(line, 'a'), ...a); gl.uniform3f(U(line, 'b'), ...b); gl.drawElements(gl.TRIANGLES, trk.n, gl.UNSIGNED_INT, 0);
         let n = 0;
         for (const {m, p: q} of events[s.e]) { const i = q.findIndex(z => z[0] >= x); if (i > 0) { const [c, d] = [q[i - 1], q[i]], t = (x - c[0]) / (d[0] - c[0]); heads.set([x, mix(c[1], d[1], t), mix(c[2], d[2], t), m], 4 * n++); } }
-        gl.useProgram(dot); gl.bindVertexArray(hv); gl.bindBuffer(gl.ARRAY_BUFFER, hb); gl.bufferSubData(gl.ARRAY_BUFFER, 0, heads); gl.uniformMatrix4fv(U(dot, 'M'), false, M); gl.uniform1f(U(dot, 'fade'), s.fade); gl.uniform1f(U(dot, 'px'), .23 * num('--size') * W * 46); gl.uniform3f(U(dot, 'a'), ...a); gl.uniform3f(U(dot, 'b'), ...b); gl.drawArrays(gl.POINTS, 0, n);
+        gl.useProgram(dot); gl.bindVertexArray(hv); gl.bindBuffer(gl.ARRAY_BUFFER, hb); gl.bufferSubData(gl.ARRAY_BUFFER, 0, heads); gl.uniformMatrix4fv(U(dot, 'M'), false, M); gl.uniform1f(U(dot, 'fade'), clamp((END - tail) / 1.5)); gl.uniform1f(U(dot, 'px'), .23 * num('--size') * W * 46); gl.uniform3f(U(dot, 'a'), ...a); gl.uniform3f(U(dot, 'b'), ...b); gl.drawArrays(gl.POINTS, 0, n);
       }
       gl.bindVertexArray(null);
     };
@@ -118,12 +118,14 @@
       reach = clamp((beam - 130) / all, .25, .7);        // the last particle arrives when the beam line is 130 px from the top of the window
       return clamp(scrollY / all);
     };
-    // the particles cross the detector in 2.2 s; their tracks stay until the next collision, then fade in 0.8 s
-    const fly = dt => { let busy = false;
-      shots = shots.filter((s, i) => { if (s.x !== null) s.x = Math.min(END, s.x + END * dt / 2200); if (i < shots.length - 1) s.fade -= dt / 800; busy ||= s.x !== null && s.x < END || s.fade < 1; return s.fade > 0; });
-      return busy; };
-    const collide = () => { for (const s of shots) s.x ??= front(s);
-      shots.push({e: (shots.at(-1).e + 1) % events.length, x: still ? END : .4, fade: 1}); if (still) shots = shots.slice(-1); wake(); };
+    // the particles cross the detector in 2.2 s; a collision leaves the screen when the next one has reached the far end
+    const fly = dt => { for (const s of shots) if (s.x !== null) s.x = Math.min(END, s.x + END * dt / 2200);
+      while (shots.length > 1 && shots[1].x >= END) shots.shift();
+      return shots.some(s => s.x !== null && s.x < END); };
+    let pressed = -1e3;
+    const collide = () => { const now = performance.now(), e = (shots.at(-1).e + 1) % events.length; if (now - pressed < 90) return;        // a key held down repeats very fast
+      pressed = now; for (const s of shots) s.x ??= front(s);
+      shots = still ? [{e, x: END}] : [...shots.filter(s => s.x > 1), {e, x: .4}]; wake(); };
     let last = 0;
     const tick = now => { const to = goal(), dt = Math.min(100, last ? now - last : 16), busy = fly(dt); last = now;       // ease by time, not by frame, so slow devices keep up
       p += (to - p) * (1 - Math.exp(-dt / 170)); turn += (wantTurn - turn) * (1 - Math.exp(-dt / 75));
