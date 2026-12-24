@@ -19,7 +19,7 @@
     <p class="lead">{{ lead|h }}</p>
     <p class="go"><a class="button" href="mailto:{{ person.email }}">{{ person.email }}</a> <a class="button line" href="cv.html">CV</a></p>
   </div>
-  <figcaption>{{ ui.hero_caption|h }} {{ ui.hero_credit|h }}</figcaption>
+  <figcaption><button class="button line collide" type="button">{{ ui.collide }}</button><p>{{ ui.hero_caption|h }} {{ ui.hero_credit|h }}</p></figcaption>
 </figure>
 
 <section class="wrap about">

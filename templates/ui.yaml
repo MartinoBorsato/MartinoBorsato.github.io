@@ -1,4 +1,5 @@
 en:
+  collide: New collision
   hero_caption: "The LHCb detector, cut open, with a simulated collision. Drag to turn it, or [take the 3D tour](https://explore-lhcb.web.cern.ch/#/en/tour)."
   hero_credit: "Geometry: LHCb Collaboration, via [Phoenix](https://github.com/HSF/phoenix)."
   hero_alt: "The LHCb detector in 3D, cut open along the beam"
@@ -58,6 +59,7 @@ en:
   website: Website
   cv_title: Curriculum Vitae
 it:
+  collide: Nuova collisione
   hero_caption: "Il rivelatore LHCb in sezione, con una collisione simulata. Trascina per ruotarlo, oppure [fai la visita guidata in 3D](https://explore-lhcb.web.cern.ch/#/it/tour)."
   hero_credit: "Geometria: Collaborazione LHCb, tramite [Phoenix](https://github.com/HSF/phoenix)."
   hero_alt: "Il rivelatore LHCb in 3D, in sezione lungo il fascio"

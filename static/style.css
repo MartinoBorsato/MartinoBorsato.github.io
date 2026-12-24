@@ -49,6 +49,8 @@ sup,sub{font-size:.7em;line-height:0}.m{white-space:nowrap;font-family:var(--ser
 .button{display:inline-flex;align-items:center;min-height:44px;padding:.4rem 1.1rem;border-radius:7px;font-weight:600;text-decoration:none;background:var(--ink);color:var(--bg)}
 .button.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--ink) 30%,transparent)}
 .button:hover{background:var(--blue);color:var(--bg);box-shadow:none}
+.button.collide{visibility:hidden;margin-bottom:.7rem;border:0;font-family:inherit;font-size:1rem;line-height:1.45;cursor:pointer;background:var(--bg)}.stage:has(canvas.on)~figcaption .collide{visibility:visible}
+.button.collide:hover{color:var(--blue);box-shadow:inset 0 0 0 1.5px var(--blue)}.button.collide:active{background:color-mix(in srgb,var(--blue) 12%,var(--bg))}
 .hero figcaption{position:absolute;right:max(1.25rem,4vw,50vw - 35rem);bottom:.9rem;max-width:34rem;text-align:right;font-size:.875rem;line-height:1.45;color:var(--soft)}
 
 /* sections */
@@ -97,6 +99,7 @@ footer{display:flex;flex-wrap:wrap;gap:.3rem 2rem;justify-content:space-between;
   .about{grid-template-columns:13rem minmax(0,1fr);gap:2.2rem}.facts{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:0 2.2rem}.facts ul+h3{margin-top:0;grid-row:1;grid-column:2}
   .topic{grid-template-columns:minmax(0,1fr);align-items:start;gap:.9rem}
 }
+@media(min-width:52.01rem) and (max-width:68rem){.hero .role,.hero .lead{max-width:32vw}}
 @media(max-width:52rem){
   .stage{position:relative;inset:auto;height:64vw;margin-top:.4rem}.stage canvas{--x:.505;--y:.53;--size:.0425}
   .hero{display:flex;flex-direction:column}.hero .wrap{width:100%;min-height:0;padding-top:1.4rem;padding-bottom:0;order:-1}
@@ -110,5 +113,5 @@ footer{display:flex;flex-wrap:wrap;gap:.3rem 2rem;justify-content:space-between;
   .papers li{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.talks .row{grid-template-columns:4.6rem minmax(0,1fr);gap:0 .8rem}
   .top ul{gap:0}.top li a{padding-inline:.55rem}
 }
-@media print{.beam,.top ul,.stage,.end .pair,.go{display:none}.end{background:none;color:inherit}}
+@media print{.beam,.top ul,.stage,.collide,.end .pair,.go{display:none}.end{background:none;color:inherit}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
