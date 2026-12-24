@@ -41,14 +41,14 @@ lead:
   it: "Studio decadimenti rari e cerco nuove particelle con l'esperimento LHCb al CERN."
 
 bio:
-  - en: "I am an experimental particle physicist. The Standard Model predicts the rare decays of beauty and charm particles very precisely, so a small deviation could reveal particles too heavy to be produced directly. I also search for light, weakly interacting particles, such as dark photons and heavy neutrinos, and develop machine-learning methods that process the detector's data in real time."
-    it: "Sono un fisico sperimentale delle particelle. Il Modello Standard predice con grande precisione i decadimenti rari delle particelle con quark beauty e charm, quindi una piccola deviazione potrebbe rivelare particelle troppo pesanti per essere prodotte direttamente. Cerco inoltre particelle leggere e debolmente interagenti, come fotoni oscuri e neutrini pesanti, e sviluppo metodi di machine learning per analizzare i dati del rivelatore in tempo reale."
+  - en: "I am an experimental particle physicist. The Standard Model predicts the rare decays of heavy quarks very precisely, so a small deviation could reveal particles too massive to be produced directly. I also search for light, weakly interacting particles, such as dark photons and heavy neutrinos, and develop machine-learning methods that process the detector's data in real time."
+    it: "Sono un fisico sperimentale delle particelle. Il Modello Standard predice con grande precisione i decadimenti rari dei quark pesanti, quindi una piccola deviazione potrebbe rivelare particelle troppo massicce per essere prodotte direttamente. Cerco inoltre particelle leggere e debolmente interagenti, come fotoni oscuri e neutrini pesanti, e sviluppo metodi di machine learning per analizzare i dati del rivelatore in tempo reale."
   - en: "I studied in Padova and took my PhD in Paris in 2015. I was then a postdoc in Santiago de Compostela and in Heidelberg, where I held a Humboldt fellowship. I came to Milano-Bicocca in 2023 with a Rita Levi Montalcini grant. Since January 2025 I have been one of the two conveners of the LHCb working group on rare decays."
     it: "Ho studiato a Padova e ho conseguito il dottorato a Parigi nel 2015. Sono stato poi postdoc a Santiago de Compostela e a Heidelberg, dove ho avuto una borsa Humboldt. Sono arrivato a Milano-Bicocca nel 2023 con il programma Rita Levi Montalcini. Da gennaio 2025 sono uno dei due convener del gruppo di lavoro di LHCb sui decadimenti rari."
 
 topics:
   - id: rare
-    name: {en: Rare decays of beauty and charm, it: Decadimenti rari di beauty e charm}
+    name: {en: Rare decays of heavy quarks, it: Decadimenti rari dei quark pesanti}
     text:
       en: "Transitions such as $b\\to s\\ell^+\\ell^-$, $b\\to s\\gamma$ and $c\\to u\\gamma$ are strongly suppressed in the Standard Model. I measure their angular distributions, the polarisation of the photon, and whether electrons and muons behave in the same way."
       it: "Transizioni come $b\\to s\\ell^+\\ell^-$, $b\\to s\\gamma$ e $c\\to u\\gamma$ sono fortemente soppresse nel Modello Standard. Ne misuro le distribuzioni angolari, la polarizzazione del fotone e verifico se elettroni e muoni si comportano allo stesso modo."
