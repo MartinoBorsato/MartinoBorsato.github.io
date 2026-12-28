@@ -8,7 +8,7 @@
    "doi": "",
    "arxiv": "2607.12825",
    "texkey": "LHCb:2026clt",
-   "citations": 1,
+   "citations": 2,
    "n_authors": 1155,
    "first_author": "Aaij, Roel",
    "collaboration": "LHCb"
@@ -99,7 +99,7 @@
    "doi": "10.1088/1361-6471/ab4574",
    "arxiv": "1903.04497",
    "texkey": "Alimena:2019zri",
-   "citations": 574,
+   "citations": 575,
    "n_authors": 201,
    "first_author": "Alimena, Juliette",
    "collaboration": ""
@@ -213,5 +213,5 @@
   "published": 707,
   "h_index": 123
  },
- "fetched": "2026-12-23"
+ "fetched": "2026-12-28"
 }
