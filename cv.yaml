@@ -158,11 +158,11 @@ ignore_papers:
 # ── Positions and education ──────────────────────────────────────────────────
 
 positions:
-  - when: since 2026                                     # CHECK: month
+  - when: since 2026-06
     what: {en: Associate professor, it: Professore associato}
     where: {en: "University of Milano-Bicocca", it: "Università degli Studi di Milano-Bicocca"}
     short: true
-  - when: 2023-06 to 2026
+  - when: 2023-06 to 2026-05
     what: {en: "Assistant professor, tenure track (RTD-B)", it: Ricercatore RTD-B}
     where: {en: "University of Milano-Bicocca", it: "Università degli Studi di Milano-Bicocca"}
     detail: {en: "Rita Levi Montalcini programme, project “Flavour anomalies and virtual photons”.", it: "Programma per giovani ricercatori Rita Levi Montalcini, progetto “Anomalie di sapore e fotoni virtuali”."}
@@ -231,6 +231,8 @@ funding:
 # ── Responsibilities ─────────────────────────────────────────────────────────
 
 lhcb_roles:
+  - when: since 2026                                     # CHECK: first year
+    text: {en: "RICH representative in the task force that optimises the design of the Upgrade II detector.", it: "Rappresentante del RICH nella task force per l'ottimizzazione del rivelatore dell'Upgrade II."}
   - when: 2025-01 to 2027-03
     text: {en: "Convener of the Rare Decays physics working group (about 200 people, more than 70 analyses in progress).", it: "Convener del gruppo di lavoro di fisica Rare Decays (circa 200 persone, più di 70 analisi in corso)."}
     short: true
@@ -256,6 +258,8 @@ other_roles:
   - when: 2023 to 2025                                   # CHECK: dates
     text: {en: "Leader of the machine-learning work package of the MSCA network SMARTHEP.", it: "Responsabile del work package Machine Learning della rete MSCA SMARTHEP."}
     short: true
+  - when: 2023 to 2026
+    text: {en: "Committees at Milano-Bicocca: evaluation of the department's research fund (2026), selection for a scholarship (2025) and for a research fellowship (2023).", it: "Commissioni a Milano-Bicocca: valutazione per il Fondo di Ateneo, quota dipartimentale (2026), selezione per una borsa di studio (2025) e per un assegno di ricerca (2023)."}
 
 # ── Students ─────────────────────────────────────────────────────────────────
 # Numbers only, no names. They appear in the CV, not on the website.
@@ -318,9 +322,11 @@ teaching:
 # cds: the record number of the slides on the CERN Document Server (optional).
 
 talks:
+  - {when: 2026-09, event: "Third MESH Workshop (Matter, Energy, Safety and Health)", place: "Milan, Italy", title: "The flavour challenge at the LHC: the LHCb experiment"}
   - {when: 2026-08, event: ICHEP 2026, place: "Natal, Brazil", title: "Recent results from LHCb on flavour-changing charged-current decays", cds: 2967743}   # CHECK: title and place
   - {when: 2026-03, event: "The X17 particle: status and new ideas", place: "Trento, Italy", title: "Ongoing search for X17 at the LHCb experiment", cds: 2957825}   # CHECK: title and place
   - {when: 2025-11, event: WIFAI 2025, place: "Bari, Italy", title: "Status and prospects of rare decay searches at LHCb"}
+  - {when: 2025-10, event: "4th DRD4 Collaboration Meeting", place: CERN, title: "Rings of light, speed of AI: YOLO for Cherenkov reconstruction"}
   - {when: 2025-10, event: "Taming hadronic uncertainties in and beyond the Standard Model", place: "Paris, France", title: "Taming hadronic uncertainties using rare (semi-)leptonic decays"}
   - {when: 2025-09, event: "FCCP 2025, Flavour Changing and Conserving Processes", place: "Anacapri, Italy", title: "Rare heavy-flavour decays at LHCb", cds: 2944895}
   - {when: 2025-09, event: KAON 2025, place: "Mainz, Germany", title: "$B$ anomalies: status and prospects from LHCb", cds: 2942161, plenary: true}
@@ -402,7 +408,7 @@ reviewing:
     text: {en: "Referee for Physical Review Letters, Physics Letters B, Physical Review D and Chinese Physics C.", it: "Revisore per Physical Review Letters, Physics Letters B, Physical Review D e Chinese Physics C."}
     short: true
   - when: since 2019
-    text: {en: "Member of eight PhD committees: EPFL (three), IGFAE Santiago de Compostela (three), LAPTH Annecy and University of Barcelona.", it: "Membro di otto commissioni di dottorato: EPFL (tre), IGFAE Santiago de Compostela (tre), LAPTH Annecy e Università di Barcellona."}
+    text: {en: "Member of eight PhD committees: EPFL (three), IGFAE Santiago de Compostela (three), LAPTH Annecy and University of Barcelona. External referee of a thesis for the University of Bologna (2026) and jury member of a candidacy exam at EPFL (2025).", it: "Membro di otto commissioni di dottorato: EPFL (tre), IGFAE Santiago de Compostela (tre), LAPTH Annecy e Università di Barcellona. Valutatore esterno di una tesi per l'Università di Bologna (2026) e membro della commissione di un candidacy exam all'EPFL (2025)."}
   - when: since 2016
     text: {en: "Internal reviewer of five LHCb analyses, and of many more as working-group convener.", it: "Revisore interno di cinque analisi di LHCb, e di molte altre in qualità di convener."}
 
@@ -410,6 +416,8 @@ outreach:
   - when: 2015 to 2026                                   # CHECK: first year
     text: {en: "Co-organiser of the International Masterclasses for high-school students in Paris (2015), Santiago (2016, 2017), at CERN (2018), in Heidelberg (2019, 2021) and Milano-Bicocca (2024, 2026).", it: "Co-organizzazione delle International Masterclass per studenti delle superiori a Parigi (2015), Santiago (2016, 2017), al CERN (2018), a Heidelberg (2019, 2021) e a Milano-Bicocca (2024, 2026)."}
     short: true
+  - when: 2026-09
+    text: {en: "Opening lecture, “From cosmic rays to particle accelerators”, of a week of hands-on cosmic-ray measurements for high-school students, Milano-Bicocca.", it: "Lezione introduttiva “Dai raggi cosmici agli acceleratori di particelle” per una settimana di misure di raggi cosmici con studenti delle superiori, Milano-Bicocca."}
   - when: 2025-12
     text: {en: "Video on cosmic rays for the social channels of the University of Milano-Bicocca (more than 60,000 views on Instagram).", it: "Video sui raggi cosmici per i canali social dell'Università di Milano-Bicocca (oltre 60 mila visualizzazioni su Instagram)."}
   - when: 2023 to 2025

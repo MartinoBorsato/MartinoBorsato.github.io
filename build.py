@@ -62,7 +62,7 @@ def when(value, lang, long_dash="–"):
 
 
 ITALIAN_PLACES = {"Brazil": "Brasile", "Italy": "Italia", "France": "Francia", "Germany": "Germania", "Hungary": "Ungheria",
-                  "Spain": "Spagna", "Greece": "Grecia", "Czech Republic": "Repubblica Ceca", "Prague": "Praga",
+                  "Spain": "Spagna", "Greece": "Grecia", "Czech Republic": "Repubblica Ceca", "Prague": "Praga", "Milan": "Milano",
                   "Mexico": "Messico", "China": "Cina", "Sweden": "Svezia", "Stockholm": "Stoccolma", "UK": "Regno Unito",
                   "Paris": "Parigi", "Edinburgh": "Edimburgo", "Switzerland": "Svizzera", "Japan": "Giappone",
                   "Netherlands": "Paesi Bassi", "Portugal": "Portogallo", "Croatia": "Croazia", "Poland": "Polonia"}
