@@ -215,7 +215,7 @@ funding:
     text: {en: "Rita Levi Montalcini programme for young researchers (2020 call): three-year tenure-track position plus research costs, €202k in total.", it: "Programma per Giovani Ricercatori Rita Levi Montalcini (bando 2020): contratto RTD-B di tre anni più costi di ricerca, per un totale di 202 k€."}
     short: true
   - when: 2022-08
-    text: {en: "Permanent researcher position at INFN, ranked second in a national competition for 18 posts (call 23521/2021). Declined.", it: "Posto di ricercatore INFN di III livello a tempo indeterminato, secondo in graduatoria nel concorso per 18 posti (bando 23521/2021). Declinato."}
+    text: {en: "Permanent researcher position at INFN, ranked second in a national competition for 18 posts (call 23521/2021). Declined to take up the Rita Levi Montalcini position.", it: "Posto di ricercatore INFN di III livello a tempo indeterminato, secondo in graduatoria nel concorso per 18 posti (bando 23521/2021). Declinato per accettare la posizione Rita Levi Montalcini."}
     short: true
   - when: 2021-10
     text: {en: "Marie Skłodowska-Curie Innovative Training Network SMARTHEP, on machine learning, real-time analysis and hybrid computing. One of the doctoral positions was in Heidelberg, supervised with Prof. Hansmann-Menzemer.", it: "Rete di formazione Marie Skłodowska-Curie (MSCA-ITN) SMARTHEP, su machine learning, analisi in tempo reale e architetture di calcolo ibride. Uno dei dottorandi è stato formato a Heidelberg con la supervisione della Prof.ssa Hansmann-Menzemer e mia."}
@@ -399,13 +399,13 @@ organisation:
 
 reviewing:
   - when: since 2025
-    text: {en: "Reviewer of project proposals for the Swiss National Science Foundation.", it: "Revisore di progetti per il Fondo nazionale svizzero per la ricerca scientifica."}
+    text: {en: "Reviewer of project proposals for the Swiss National Science Foundation (SNSF) and the Austrian Science Fund (FWF).", it: "Revisore di progetti per il Fondo nazionale svizzero per la ricerca scientifica (SNSF) e per il Fondo austriaco per la scienza (FWF)."}
     short: true
   - when: since 2020
     text: {en: "Referee for Physical Review Letters, Physics Letters B, Physical Review D and Chinese Physics C.", it: "Revisore per Physical Review Letters, Physics Letters B, Physical Review D e Chinese Physics C."}
     short: true
   - when: since 2019
-    text: {en: "Member of seven PhD committees: EPFL (two), IGFAE Santiago de Compostela (three), LAPTH Annecy and University of Barcelona.", it: "Membro di sette commissioni di dottorato: EPFL (due), IGFAE Santiago de Compostela (tre), LAPTH Annecy e Università di Barcellona."}
+    text: {en: "Member of eight PhD committees: EPFL (three), IGFAE Santiago de Compostela (three), LAPTH Annecy and University of Barcelona.", it: "Membro di otto commissioni di dottorato: EPFL (tre), IGFAE Santiago de Compostela (tre), LAPTH Annecy e Università di Barcellona."}
   - when: since 2016
     text: {en: "Internal reviewer of five LHCb analyses, and of many more as working-group convener.", it: "Revisore interno di cinque analisi di LHCb, e di molte altre in qualità di convener."}
 
