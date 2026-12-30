@@ -222,19 +222,16 @@ funding:
     short: true
   - when: 2021-04
     text: {en: "Italian national qualification as associate professor, field 02/A1 (experimental physics of fundamental interactions).", it: "Abilitazione Scientifica Nazionale alle funzioni di professore di seconda fascia, settore 02/A1 (Fisica sperimentale delle interazioni fondamentali)."}
-    short: true
   - when: 2020-03
     text: {en: "Alexander von Humboldt research fellowship for the project “Breaking symmetries with electrons at LHCb”, two years in Heidelberg.", it: "Borsa di ricerca della fondazione Alexander von Humboldt per il progetto “Breaking symmetries with electrons at LHCb”, due anni a Heidelberg."}
     short: true
-  - when: 2016 to 2019
-    text: {en: "Three Seals of Excellence from the European Commission for Horizon 2020 proposals (2016, 2017 and 2019).", it: "Tre Seal of Excellence della Commissione Europea per proposte Horizon 2020 (2016, 2017 e 2019)."}
   - when: 2013-02
     text: {en: "Elsevier young researcher award at the Vienna Conference on Instrumentation (VCI 2013).", it: "Premio Elsevier per giovani ricercatori alla Vienna Conference on Instrumentation (VCI 2013)."}
 
 # ── Responsibilities ─────────────────────────────────────────────────────────
 
 lhcb_roles:
-  - when: 2025 to 2026
+  - when: 2025-01 to 2027-03
     text: {en: "Convener of the Rare Decays physics working group (about 200 people, more than 70 analyses in progress).", it: "Convener del gruppo di lavoro di fisica Rare Decays (circa 200 persone, più di 70 analisi in corso)."}
     short: true
   - when: 2025 to 2026
@@ -414,7 +411,7 @@ outreach:
     text: {en: "Co-organiser of the International Masterclasses for high-school students in Paris (2015), Santiago (2016, 2017), at CERN (2018), in Heidelberg (2019, 2021) and Milano-Bicocca (2024, 2026).", it: "Co-organizzazione delle International Masterclass per studenti delle superiori a Parigi (2015), Santiago (2016, 2017), al CERN (2018), a Heidelberg (2019, 2021) e a Milano-Bicocca (2024, 2026)."}
     short: true
   - when: 2025-12
-    text: {en: "Video on cosmic rays for the social channels of the University of Milano-Bicocca (60,000 views).", it: "Video sui raggi cosmici per i canali social dell'Università di Milano-Bicocca (60 mila visualizzazioni)."}
+    text: {en: "Video on cosmic rays for the social channels of the University of Milano-Bicocca (more than 60,000 views on Instagram).", it: "Video sui raggi cosmici per i canali social dell'Università di Milano-Bicocca (oltre 60 mila visualizzazioni su Instagram)."}
   - when: 2023 to 2025
     text: {en: "Trips to CERN for physics students of Milano-Bicocca: introduction to flavour physics and underground guide at LHCb.", it: "Viaggi al CERN per gli studenti di fisica di Milano-Bicocca: introduzione alla fisica del sapore e guida sotterranea a LHCb."}
   - when: 2020-11
@@ -424,10 +421,8 @@ outreach:
   - when: 2016-12
     text: {en: "Video call with two lower-secondary classes in Dozza Imolese about research in physics.", it: "Videoconferenza con due classi di scuola secondaria di primo grado di Dozza Imolese sulla ricerca in fisica."}
   - when: 2016-05
-    text: {en: "Interview on CERN and on life as a researcher abroad, regional news of Rai 3 Veneto.", it: "Intervista sul CERN e sul mio percorso di ricercatore all'estero, TG regionale Rai 3 Veneto."}
-  - when: 2016-05
     text: {en: "Public lecture on the new large experiments in physics, “Pensare il cambiamento”, Treviso (in Italian).", it: "Conferenza pubblica “Bosoni, neutrini, raggi cosmici, onde gravitazionali: le frontiere aperte dai nuovi grandi esperimenti della fisica”, incontri “Pensare il cambiamento”, Treviso."}
 
 languages:
-  en: "Italian (native), English (fluent), French (advanced), Spanish (advanced), German (intermediate)"
-  it: "Italiano (madrelingua), inglese (molto avanzato), francese (avanzato), spagnolo (avanzato), tedesco (intermedio)"
+  en: "Italian (native), English (fluent), French (advanced), Spanish (advanced), German (basic)"
+  it: "Italiano (madrelingua), inglese (molto avanzato), francese (avanzato), spagnolo (avanzato), tedesco (base)"
