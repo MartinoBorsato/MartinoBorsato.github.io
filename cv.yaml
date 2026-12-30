@@ -231,12 +231,12 @@ funding:
 # ── Responsibilities ─────────────────────────────────────────────────────────
 
 lhcb_roles:
-  - when: since 2026                                     # CHECK: first year
+  - when: since 2026-05
     text: {en: "RICH representative in the task force that optimises the design of the Upgrade II detector.", it: "Rappresentante del RICH nella task force per l'ottimizzazione del rivelatore dell'Upgrade II."}
   - when: 2025-01 to 2027-03
     text: {en: "Convener of the Rare Decays physics working group (about 200 people, more than 70 analyses in progress).", it: "Convener del gruppo di lavoro di fisica Rare Decays (circa 200 persone, più di 70 analisi in corso)."}
     short: true
-  - when: 2025 to 2026
+  - when: 2025-01 to 2027-03
     text: {en: "Member of the Physics Planning Group.", it: "Membro del Physics Planning Group."}
     short: true
   - when: 2023 to 2025
@@ -255,8 +255,8 @@ lhcb_roles:
 other_roles:
   - when: since 2025
     text: {en: "Management Committee member for Italy, with Prof. Simone Giagu, in the COST Action [EPIGRAPHY](https://epigraphy.ai/) (CA24153).", it: "Membro del Management Committee della COST Action [EPIGRAPHY](https://epigraphy.ai/) (CA24153) in rappresentanza dell'Italia, insieme al Prof. Simone Giagu."}
-  - when: 2023 to 2025                                   # CHECK: dates
-    text: {en: "Leader of the machine-learning work package of the MSCA network SMARTHEP.", it: "Responsabile del work package Machine Learning della rete MSCA SMARTHEP."}
+  - when: 2023 to 2025
+    text: {en: "Co-leader of the machine-learning work package of the MSCA network SMARTHEP.", it: "Co-responsabile del work package Machine Learning della rete MSCA SMARTHEP."}
     short: true
   - when: 2023 to 2026
     text: {en: "Committees at Milano-Bicocca: evaluation of the department's research fund (2026), selection for a scholarship (2025) and for a research fellowship (2023).", it: "Commissioni a Milano-Bicocca: valutazione per il Fondo di Ateneo, quota dipartimentale (2026), selezione per una borsa di studio (2025) e per un assegno di ricerca (2023)."}
@@ -264,7 +264,7 @@ other_roles:
 # ── Students ─────────────────────────────────────────────────────────────────
 # Numbers only, no names. They appear in the CV, not on the website.
 
-supervised: {phd: 6, master: 8, bachelor: 7}             # CHECK: numbers
+supervised: {phd: 5, master: 8, bachelor: 11}            # finished or in progress; see the last words of "supervised" in templates/ui.yaml
 supervision:
   - when: 2025 to 2026
     text: {en: "Supervisor of two undergraduate students during their one-month INFN internships at CERN.", it: "Supervisore di due studenti della laurea triennale durante gli stage INFN di un mese al CERN."}
@@ -367,7 +367,8 @@ seminars:
   - {when: 2021-07, place: Brookhaven National Laboratory, title: "Recent hints of lepton universality violation in rare $B$ decays"}
   - {when: 2021-04, place: Karlsruhe Institute of Technology, title: "Measurements of flavor anomalies with the LHCb experiment"}
   - {when: 2021-04, place: "Institute for Theoretical Physics, Heidelberg", title: "Neutral-current $B$ anomalies: an experimental perspective"}
-  - {when: 2018-11, place: Universität Heidelberg, title: "Dark sector searches at LHCb"}
+  - {when: 2018-11, place: "Particle Colloquium, Universität Heidelberg", title: "Exploring dark sectors with the LHCb experiment"}
+  - {when: 2018-06, place: Universität Heidelberg, title: "The case for direct searches at LHCb"}
   - {when: 2018-04, place: "CP3, Louvain-la-Neuve", title: "The case for direct searches at LHCb"}
   - {when: 2017-11, place: "Scuola Normale Superiore, Pisa", title: "Anomalies in $B$ decays: an experimental perspective"}
   - {when: 2017-05, place: "Collider Cross Talk, CERN", title: "Search for new physics with $b\\to s\\ell\\ell$ decays at LHCb"}
@@ -389,6 +390,8 @@ organisation:
     text: {en: "Organiser, final meeting of the European training network SMARTHEP, Milano-Bicocca (about 30 participants).", it: "Organizzazione dell'incontro finale della rete europea SMARTHEP, Milano-Bicocca (circa 30 partecipanti)."}
   - when: 2024-03
     text: {en: "Organiser, workshop on radiative leptonic decays, Marseille, partly funded by my Montalcini grant.", it: "Organizzazione del workshop Radiative leptonic decays, Marsiglia, in parte finanziato con i fondi Montalcini."}
+  - when: 2022-07
+    text: {en: "Chair of two parallel sessions, SUSY 2022 conference, Ioannina.", it: "Chair di due sessioni parallele alla conferenza SUSY 2022, Ioannina."}
   - when: 2020 to 2021
     text: {en: "Organiser, annual meeting of the German LHCb groups and flavour theorists (about 80 participants), Bonn 2020 and Dortmund 2021.", it: "Organizzazione dell'incontro annuale dei gruppi LHCb tedeschi e dei fisici teorici del flavour (circa 80 partecipanti), Bonn 2020 e Dortmund 2021."}
   - when: 2020-02
@@ -405,12 +408,12 @@ reviewing:
     text: {en: "Reviewer of project proposals for the Swiss National Science Foundation (SNSF) and the Austrian Science Fund (FWF).", it: "Revisore di progetti per il Fondo nazionale svizzero per la ricerca scientifica (SNSF) e per il Fondo austriaco per la scienza (FWF)."}
     short: true
   - when: since 2020
-    text: {en: "Referee for Physical Review Letters, Physics Letters B, Physical Review D and Chinese Physics C.", it: "Revisore per Physical Review Letters, Physics Letters B, Physical Review D e Chinese Physics C."}
+    text: {en: "Referee for Physical Review Letters, Physical Review D, Physics Letters B, Chinese Physics C and the Journal of Instrumentation (JINST).", it: "Revisore per Physical Review Letters, Physical Review D, Physics Letters B, Chinese Physics C e Journal of Instrumentation (JINST)."}
     short: true
-  - when: since 2019
-    text: {en: "Member of eight PhD committees: EPFL (three), IGFAE Santiago de Compostela (three), LAPTH Annecy and University of Barcelona. External referee of a thesis for the University of Bologna (2026) and jury member of a candidacy exam at EPFL (2025).", it: "Membro di otto commissioni di dottorato: EPFL (tre), IGFAE Santiago de Compostela (tre), LAPTH Annecy e Università di Barcellona. Valutatore esterno di una tesi per l'Università di Bologna (2026) e membro della commissione di un candidacy exam all'EPFL (2025)."}
   - when: since 2016
-    text: {en: "Internal reviewer of five LHCb analyses, and of many more as working-group convener.", it: "Revisore interno di cinque analisi di LHCb, e di molte altre in qualità di convener."}
+    text: {en: "Member of seven PhD committees: EPFL (three), IGFAE Santiago de Compostela (three) and LAPTH Annecy. External referee of theses for the universities of Bologna and Barcelona (2026), jury member of a candidacy exam at EPFL (2025) and external expert for a master's thesis at EPFL (2023).", it: "Membro di sette commissioni di dottorato: EPFL (tre), IGFAE Santiago de Compostela (tre) e LAPTH Annecy. Valutatore esterno di tesi per le università di Bologna e Barcellona (2026), membro della commissione di un candidacy exam all'EPFL (2025) ed esperto esterno per una tesi magistrale all'EPFL (2023)."}
+  - when: since 2016
+    text: {en: "Internal reviewer of five LHCb analyses, two of them as chair of the review committee, and of many more as working-group convener.", it: "Revisore interno di cinque analisi di LHCb, due delle quali come presidente del comitato di revisione, e di molte altre in qualità di convener."}
 
 outreach:
   - when: 2015 to 2026                                   # CHECK: first year
