@@ -6,6 +6,7 @@
     python build.py --refresh    first update papers and citations from INSPIRE
     python build.py --check      list papers on INSPIRE that are missing from cv.yaml
 """
+import hashlib
 import argparse, datetime as dt, html, json, re, shutil, subprocess, sys, tempfile, time
 import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
@@ -356,7 +357,9 @@ def build(data, cache, pdf=True):
     levels = ("phd", "master", "bachelor")
     supervised = {k: len(data["students"][k]) for k in levels}
     supervised["now"] = sum(s.get("year") == "now" for k in levels for s in data["students"][k])
-    common = {**data, "papers": papers, "supervised": supervised, "ui_all": UI, "totals": cache["totals"],
+    # a new address for the style sheet and script when they change, so browsers do not use an old copy
+    version = hashlib.md5(b"".join((ROOT / "static" / f).read_bytes() for f in ("style.css", "detector.js"))).hexdigest()[:8]
+    common = {**data, "papers": papers, "supervised": supervised, "version": version, "ui_all": UI, "totals": cache["totals"],
               "n_talks": len(data["talks"]), "n_seminars": len(data.get("seminars") or []),
               "pdfs": PDFS}
 
