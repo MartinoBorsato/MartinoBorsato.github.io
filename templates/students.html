@@ -11,6 +11,16 @@
 {% endfor %}
 </div></div>
 <div class="split" style="--c:var(--ml)"><h2>{{ ui.hackathon }}</h2><p class="c" style="max-width:44rem">{{ hackathon|h }}</p></div>
+<div class="split"><h2>{{ ui.my_students }}</h2><div class="people">
+{% for level in ('phd', 'master', 'bachelor', 'internship') %}
+  <h3>{{ ui[level] }}</h3>
+  <ul>
+{% for s in students[level] %}
+    <li>{% if s.thesis %}<a href="{{ s.thesis }}">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}{% if s.where or s.year %} <span class="soft">{{ s.where|t }}{% if s.where and s.year %}, {% endif %}{{ ui.now if s.year == 'now' else s.year or '' }}</span>{% endif %}</li>
+{% endfor %}
+  </ul>
+{% endfor %}
+</div></div>
 <div class="split"><h2>{{ ui.office }}</h2><p>{{ person.office|t }}<br><span class="soft">{{ person.address }}</span></p></div>
 </div>
 {% endblock %}

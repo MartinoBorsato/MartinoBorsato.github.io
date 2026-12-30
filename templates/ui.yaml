@@ -54,7 +54,9 @@ en:
   updated: Updated
   metrics: "Co-author of {n} published papers, h-index {h} (INSPIRE, {date})."
   metrics_more: "{t} talks at international conferences and workshops, {s} seminars."
-  supervised: "Supervised or co-supervised {p} PhD, {m} master's and {b} bachelor's students (one PhD and one bachelor's in progress)."
+  supervised: "Supervised or co-supervised {p} PhD, {m} master's and {b} bachelor's students ({n} in progress)."
+  my_students: Students I have supervised
+  internship: INFN internships at CERN
   papers_talks: Papers and talks
   website: Website
   cv_title: Curriculum Vitae
@@ -114,7 +116,9 @@ it:
   updated: Aggiornato a
   metrics: "Coautore di {n} articoli pubblicati, h-index {h} (INSPIRE, {date})."
   metrics_more: "{t} presentazioni a conferenze e workshop internazionali, {s} seminari."
-  supervised: "Supervisore o co-supervisore di {p} studenti di dottorato, {m} magistrali e {b} triennali (un dottorato e una triennale in corso)."
+  supervised: "Supervisore o co-supervisore di {p} studenti di dottorato, {m} magistrali e {b} triennali ({n} in corso)."
+  my_students: Studenti che ho seguito
+  internship: Stage INFN al CERN
   papers_talks: Articoli e presentazioni
   website: Sito
   cv_title: Curriculum Vitae

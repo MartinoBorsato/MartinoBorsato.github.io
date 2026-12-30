@@ -86,6 +86,10 @@ section{padding-block:clamp(1.8rem,3.4vw,3.1rem)}
 .row .w{color:var(--soft);font-variant-numeric:tabular-nums}.row .c{max-width:44rem}
 .talks .row{grid-template-columns:5.2rem minmax(0,1fr)}.talks .t{font:1.2rem/1.35 var(--serif)}
 
+/* names of students */
+.people{display:grid;grid-template-columns:10.4rem minmax(0,1fr);gap:1.5rem 1.2rem}.people h3{font-size:1rem;line-height:inherit}
+.people ul{columns:14rem 2;column-gap:2rem}.people li{break-inside:avoid;padding-bottom:.45rem}.people li .soft{display:block;font-size:.95rem;line-height:1.4}
+
 /* the dark end of every page */
 .end{background:var(--deep);color:#eef0f6;margin-top:clamp(2rem,4vw,3.5rem)}.end a{color:#fff}.end .button{background:#fff;color:#28324a}.end .button.line{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff70}.end .button:hover{background:#f3c55d;color:#1b2233}
 .end :focus-visible{outline-color:#fff}
@@ -110,7 +114,7 @@ footer{display:flex;flex-wrap:wrap;gap:.3rem 2rem;justify-content:space-between;
 }
 @media(max-width:40rem){
   body{font-size:1rem}.about{grid-template-columns:minmax(0,1fr);gap:1.6rem}.about img{max-width:11rem}.topics{grid-template-columns:minmax(0,1fr)}
-  .papers li{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.talks .row{grid-template-columns:4.6rem minmax(0,1fr);gap:0 .8rem}
+  .papers li,.people{grid-template-columns:minmax(0,1fr)}.people{gap:.5rem}.people ul+h3{margin-top:.9rem}.row{grid-template-columns:minmax(0,1fr)}.talks .row{grid-template-columns:4.6rem minmax(0,1fr);gap:0 .8rem}
   .top ul{gap:0}.top li a{padding-inline:.55rem}
 }
 @media print{.beam,.top ul,.stage,.collide,.end .pair,.go{display:none}.end{background:none;color:inherit}}

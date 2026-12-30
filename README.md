@@ -22,6 +22,14 @@ Everything is generated from **`cv.yaml`**: the website in English and Italian, 
        selected: true     # also on the home page and in the two-page CV
    ```
 
+   or a student (Students page and full CV; the totals are counted by themselves):
+
+   ```yaml
+   students:
+     bachelor:
+       - {name: Name Surname, where: Milano-Bicocca, year: now}     # now = in progress, then the year
+   ```
+
 3. Click *Commit changes*. The site and the PDFs are rebuilt within a few minutes.
 
 If something is mistyped the build fails, GitHub sends you an email, and the old site stays online.

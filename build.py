@@ -353,7 +353,10 @@ def build(data, cache, pdf=True):
     (DIST / "cv").mkdir()
 
     data = {**data, "talks": all_talks(data)}
-    common = {**data, "papers": papers, "ui_all": UI, "totals": cache["totals"],
+    levels = ("phd", "master", "bachelor")
+    supervised = {k: len(data["students"][k]) for k in levels}
+    supervised["now"] = sum(s.get("year") == "now" for k in levels for s in data["students"][k])
+    common = {**data, "papers": papers, "supervised": supervised, "ui_all": UI, "totals": cache["totals"],
               "n_talks": len(data["talks"]), "n_seminars": len(data.get("seminars") or []),
               "pdfs": PDFS}
 

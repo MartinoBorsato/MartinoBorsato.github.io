@@ -47,7 +47,7 @@ ORCID \href{https://orcid.org/<< person.orcid >>}{<< person.orcid >>}\quad \href
 <% endmacro %>
 <% set metrics = ui.metrics.format(n=totals.published, h=totals.h_index, date=updated) %>
 <% set talkline = ui.metrics_more.format(t=n_talks, s=n_seminars) %>
-<% set superline = ui.supervised.format(p=supervised.phd, m=supervised.master, b=supervised.bachelor) %>
+<% set superline = ui.supervised.format(p=supervised.phd, m=supervised.master, b=supervised.bachelor, n=supervised.now) %>
 
 \sect{<< ui.positions >>}
 << entries(positions) >>
@@ -80,7 +80,9 @@ ORCID \href{https://orcid.org/<< person.orcid >>}{<< person.orcid >>}\quad \href
 << entries(teaching) >>
 \sect{<< ui.supervision >>}
 \entry{}{<< superline|x >>}
-<< entries(supervision) >>
+<% for level in ('phd', 'master', 'bachelor', 'internship') %>
+\entry{}{\textbf{<< ui[level] >>}: <% for s in students[level] %><% if s.thesis %>\href{<< s.thesis >>}{<< s.name|x >>}<% else %><< s.name|x >><% endif %><% if s.where or s.year %> \soft{(<< s.where|x >><% if s.where and s.year %>, <% endif %><< ui.now if s.year == 'now' else s.year or '' >>)}<% endif %><% if not loop.last %>, <% endif %><% endfor %>}
+<% endfor %>
 \sect{<< ui.selected >>}
 \par\vspace{2pt}<< metrics|x >> << ui.pub_intro|x >>\par
 <% for p in papers %><< paper(p) >><% endfor %>

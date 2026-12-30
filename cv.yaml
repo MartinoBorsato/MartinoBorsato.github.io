@@ -262,9 +262,45 @@ other_roles:
     text: {en: "Committees at Milano-Bicocca: evaluation of the department's research fund (2026), selection for a scholarship (2025) and for a research fellowship (2023).", it: "Commissioni a Milano-Bicocca: valutazione per il Fondo di Ateneo, quota dipartimentale (2026), selezione per una borsa di studio (2025) e per un assegno di ricerca (2023)."}
 
 # ── Students ─────────────────────────────────────────────────────────────────
-# Numbers only, no names. They appear in the CV, not on the website.
+# One line per student, newest first: they appear on the Students page and in the
+# full CV, and the totals in all the CVs are counted from here.
+#   year: now   → in progress; change it to the year when the student finishes
+#   thesis:     → link, if the thesis is public
+# where, year and thesis can be left out.
 
-supervised: {phd: 5, master: 8, bachelor: 11}            # finished or in progress; see the last words of "supervised" in templates/ui.yaml
+students:
+  phd:
+    - {name: Alice Moro, where: Milano-Bicocca, year: now}
+    - {name: Carlos Cocha, where: Heidelberg, year: 2026, thesis: "https://archiv.ub.uni-heidelberg.de/volltextserver/39090/"}
+    - {name: Fabian Glaser, where: "Heidelberg, Paris-Saclay", year: 2025, thesis: "https://archiv.ub.uni-heidelberg.de/volltextserver/37938/"}
+    - {name: David Gerick, where: Heidelberg, year: 2021, thesis: "https://www.physi.uni-heidelberg.de/Publications/DissertationDavidGerick.pdf"}
+    - {name: Renata Kopečná, where: Heidelberg, year: 2021, thesis: "https://www.physi.uni-heidelberg.de/Publications/thesis_Kopecna_final.pdf"}
+  master:
+    - {name: Bernd Mumme, where: "Heidelberg, Milano-Bicocca", year: 2026, thesis: "https://www.physi.uni-heidelberg.de/Publications/master-thesis_berndmumme_20260614.pdf"}
+    - {name: Gaspard Desjonquères, where: {en: "internship from ENS Paris-Saclay, Milano-Bicocca", it: "tirocinio da ENS Paris-Saclay, Milano-Bicocca"}, year: 2024}
+    - {name: Tom Wolf, where: Heidelberg, year: 2023, thesis: "https://www.physi.uni-heidelberg.de/Publications/Masterarbeit_Tom_Wolf.pdf"}
+    - {name: Martina Bonaventura, where: {en: "Heidelberg, Erasmus from Padova", it: "Heidelberg, Erasmus da Padova"}}
+    - {name: Miguel Ruiz Diaz, where: Heidelberg, year: 2022, thesis: "https://www.physi.uni-heidelberg.de/Publications/MA_MRuizDiaz.pdf"}
+    - {name: Jonathan Brandt, where: Heidelberg, year: 2021, thesis: "https://www.physi.uni-heidelberg.de/Publications/MA_brandt.pdf"}
+    - {name: Fabian Glaser, where: Heidelberg, year: 2021, thesis: "https://www.physi.uni-heidelberg.de/Publications/MA_FabianGlaser.pdf"}
+    - {name: Maurice Morgenthaler, where: Heidelberg, year: 2021, thesis: "https://www.physi.uni-heidelberg.de/Publications/Master_MMorgent_final_mitErklaerung.pdf"}
+  bachelor:
+    - {name: Giada Giuliano, where: Milano-Bicocca, year: now}
+    - {name: Charlotte Nora Meneghini, where: Milano-Bicocca, year: 2026}
+    - {name: Leonardo Migliavacca, where: Milano-Bicocca, year: 2026}
+    - {name: Daniele Ghezzi, where: Milano-Bicocca, year: 2025}
+    - {name: Giovanni Laganà, where: Milano-Bicocca, year: 2025}
+    - {name: Vincent Natho, where: Heidelberg}
+    - {name: Antonios Kontopoulos, where: Heidelberg, year: 2023, thesis: "https://www.physi.uni-heidelberg.de/Publications/BA_Thesis_Antonios_Kontopoulos.pdf"}
+    - {name: Celine Beier, where: Heidelberg, year: 2021, thesis: "https://www.physi.uni-heidelberg.de/Publications/BachelorThesis_CelineBeier.pdf"}
+    - {name: Rebecca Gartner, where: Heidelberg, year: 2021, thesis: "https://www.physi.uni-heidelberg.de/Publications/bachelorthesis_Rebecca_Gartner.pdf"}
+    - {name: Bernd Mumme, where: Heidelberg, year: 2021, thesis: "https://www.physi.uni-heidelberg.de/Publications/thesis_signed.pdf"}
+    - {name: Lennart Uecker, where: Heidelberg, year: 2020, thesis: "https://www.physi.uni-heidelberg.de/Publications/uecker_bsc_thesis.pdf"}
+  internship:                                             # INFN internships at CERN, not in the totals
+    - {name: Michele Mondin, year: 2026}
+    - {name: Ignazio Cozzoli, year: 2025}
+
+# In the two-page CV the internships are one line:
 supervision:
   - when: 2025 to 2026
     text: {en: "Supervisor of two undergraduate students during their one-month INFN internships at CERN.", it: "Supervisore di due studenti della laurea triennale durante gli stage INFN di un mese al CERN."}
